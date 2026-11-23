@@ -8,6 +8,7 @@ function chargerProjetsParCategorie() {
 
     const projets = [
         // Associations & ONG
+        { titre: 'Solidarité Femmes', description: 'Capsules et aftermovie', image: 'images/fnsf3.jpg', hoverImage: 'images/fnsf1.jpg', lien: 'fnsf.html', categorie: 'associations' },
         { titre: 'CIRÉ ASBL', description: 'La machine à expulser', image: 'images/cire2.jpg', hoverImage: 'images/cire1.jpg', lien: 'cire-asbl.html', categorie: 'associations' },
         { titre: 'ONG Equipop', description: 'Capsules réseaux sociaux', image: 'images/EQUIPOP1.jpg', hoverImage: 'images/EQUIPOP2.jpg', lien: 'ong-equipop.html', categorie: 'associations' },
         { titre: 'Loco ASBL', description: 'Vidéo promotionnelle', image: 'images/loco7.jpg', hoverImage: 'images/loco12.jpg', lien: 'loco-asbl.html', categorie: 'associations' },

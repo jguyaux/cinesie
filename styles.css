@@ -528,6 +528,10 @@ nav a:hover {
     order: -7;
 }
 
+.project-25 {
+    order: -8;
+}
+
 .project-card .project-image {
     position: relative;
     width: 100%;

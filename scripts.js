@@ -204,7 +204,8 @@ const PROJECTS = [
     {file: 'ong-equipop.html', title: 'ONG Equipop', thumb: 'images/EQUIPOP1.jpg'},
     {file: 'nosoignons.html', title: 'Nos Oignons ASBL', thumb: 'images/nosoignons21.jpg'},
     {file: 'mentor-escale.html', title: 'Mentor-Escale', thumb: 'images/mentorescale5.jpg'},
-    {file: 'cire-asbl.html', title: 'CIRÉ ASBL', thumb: 'images/cire2.jpg'}
+    {file: 'cire-asbl.html', title: 'CIRÉ ASBL', thumb: 'images/cire2.jpg'},
+    {file: 'fnsf.html', title: 'Fédération Nationale Solidarité Femmes', thumb: 'images/fnsf3.jpg'}
 ];
 
 document.addEventListener('DOMContentLoaded', enableAvisSwipe);
