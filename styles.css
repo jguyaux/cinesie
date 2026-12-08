@@ -3001,3 +3001,22 @@ footer {
     opacity: 1;
     transform: translateY(0);
 }
+/* Bandeau discret en bas du portfolio */
+.portfolio-cta {
+    max-width: 800px;
+    margin: 40px auto 60px;
+    padding: 30px 20px 0;
+    border-top: 1px solid #e5e5e5;
+    text-align: center;
+}
+
+.portfolio-cta p {
+    font-size: 1.1em;
+    color: #666;
+    margin: 0;
+}
+
+.portfolio-cta .text-link {
+    border-bottom: 1px solid currentColor;
+    padding-bottom: 2px;
+}
