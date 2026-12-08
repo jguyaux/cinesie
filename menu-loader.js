@@ -17,7 +17,7 @@ function chargerMenu() {
                 <li><a href="index.html" ${pageActuelle === 'index.html' ? 'class="active"' : ''}>Accueil</a></li>
                 <li><a href="about.html" ${pageActuelle === 'about.html' ? 'class="active"' : ''}>À propos</a></li>
                 <li><a href="projets.html" ${pageActuelle === 'projets.html' ? 'class="active"' : ''}>Projets</a></li>
-                <li><a href="ateliers.html" ${pageActuelle === 'ateliers.html' ? 'class="active"' : ''}>Ateliers</a></li>
+                <!-- ATELIERS MASQUÉS (à réactiver) : <li><a href="ateliers.html">Ateliers</a></li> -->
                 <li><a href="contact.html" ${pageActuelle === 'contact.html' ? 'class="active"' : ''}>Contact</a></li>
             </ul>
         </nav>

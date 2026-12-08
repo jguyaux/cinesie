@@ -421,7 +421,7 @@ function chargerAtelierSimple() {
     console.log("✅ Atelier trouvé:", atelier.titre);
     
     // 1. Changer le titre de la page
-    document.title = `Cinésie production | ${atelier.titre}`;
+    document.title = `Cinésie Production | ${atelier.titre}`;
     
     // 2. Changer la meta description
     const metaDesc = document.querySelector('meta[name="description"]');

@@ -20,12 +20,14 @@
   <priority>0.90</priority>
 </url>
 
+<!-- ATELIERS MASQUÉS (à réactiver)
 <url>
   <loc>https://cinesie.com/ateliers.html</loc>
   <lastmod>2025-02-20</lastmod>
   <changefreq>monthly</changefreq>
   <priority>0.90</priority>
 </url>
+-->
 
 <url>
   <loc>https://cinesie.com/about.html</loc>
@@ -71,7 +73,7 @@
 </url>
 
 <url>
-  <loc>https://cinesie.com/kill%20me.html</loc>
+  <loc>https://cinesie.com/kill-me.html</loc>
   <lastmod>2025-02-20</lastmod>
   <changefreq>yearly</changefreq>
   <priority>0.70</priority>

@@ -26,7 +26,7 @@ function chargerProjetsParCategorie() {
         { titre: 'Terrain vague', description: 'Live session 2', image: 'images/terrainvague8.jpg', hoverImage: 'images/terrainvague5.jpg', lien: 'terrainvaguels2.html', categorie: 'artistique' },
         { titre: 'Adiatta et Princesse Eka', description: 'Clip musical', image: 'images/adeka14.jpg', hoverImage: 'images/adeka24.jpg', lien: 'adiattaprincesseeka.html', categorie: 'artistique' },
         { titre: "Mirage, un jour de fête", description: 'Aftermovie', image: 'images/projet9.jpg', hoverImage: 'images/Mirage 01.png', lien: 'mirage-un-jour-de-fete.html', categorie: 'artistique' },
-        { titre: 'Kill me', description: 'Clip musical', image: 'images/killme12.jpg', hoverImage: 'images/killme4.jpg', lien: 'kill me.html', categorie: 'artistique' },
+        { titre: 'Kill me', description: 'Clip musical', image: 'images/killme12.jpg', hoverImage: 'images/killme4.jpg', lien: 'kill-me.html', categorie: 'artistique' },
         { titre: 'Terrain vague', description: 'Live session 1', image: 'images/projet1.jpg', hoverImage: 'images/projet1-hover.jpg', lien: 'terrain-vague-1.html', categorie: 'artistique' },
         { titre: 'Souffle de couleurs', description: "Portrait d'artiste", image: 'images/projet8-image1.jpg', hoverImage: 'images/projet8-image6.jpg', lien: 'souffle-de-couleurs.html', categorie: 'artistique' },
         // Documentaire

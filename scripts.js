@@ -194,7 +194,7 @@ const PROJECTS = [
     {file: 'leridiculenetuepas.html', title: 'Le ridicule ne tue pas...', thumb: 'images/Bubble 01.png'},
     {file: 'libre.html', title: 'Libre', thumb: 'images/Libre-image4.png'},
     {file: 'terrainvaguels2.html', title: 'Terrain vague (2)', thumb: 'images/terrainvague8.jpg'},
-    {file: 'kill me.html', title: 'Kill me', thumb: 'images/killme12.jpg'},
+    {file: 'kill-me.html', title: 'Kill me', thumb: 'images/killme12.jpg'},
     {file: 'huitquestionscap.html', title: 'Echos Communication', thumb: 'images/echos1.jpg'},
     {file: 'fdss.html', title: 'Fédé. des Services Sociaux', thumb: 'images/fdss2.jpg'},
     {file: 'adiattaprincesseeka.html', title: 'Adiatta et Princesse Eka', thumb: 'images/adeka14.jpg'},
@@ -218,7 +218,7 @@ function injectProjectNav() {
     const projects = PROJECTS;
 
     const path = window.location.pathname.split('/').pop();
-    const idx = projects.findIndex(p => p.file === path || (p.file === 'kill me.html' && path === 'kill%20me.html'));
+    const idx = projects.findIndex(p => p.file === path || (p.file === 'kill-me.html' && (path === 'kill%20me.html' || path === 'kill me.html')));
     if (idx === -1) return;
 
     // On touch-capable devices prefer swipe navigation — do not show arrow controls
@@ -290,7 +290,7 @@ function enableProjectSwipe() {
     if (!('ontouchstart' in window)) return;
 
     const path = window.location.pathname.split('/').pop();
-    const idx = PROJECTS.findIndex(p => p.file === path || (p.file === 'kill me.html' && path === 'kill%20me.html'));
+    const idx = PROJECTS.findIndex(p => p.file === path || (p.file === 'kill-me.html' && (path === 'kill%20me.html' || path === 'kill me.html')));
     if (idx === -1) return;
 
     let touchStartX = 0;
@@ -308,7 +308,7 @@ function enableProjectSwipe() {
         const touchEndX = e.changedTouches && e.changedTouches[0] ? e.changedTouches[0].clientX : 0;
         const delta = touchEndX - touchStartX;
         if (Math.abs(delta) < threshold) return;
-        const currentIdx = PROJECTS.findIndex(p => p.file === path || (p.file === 'kill me.html' && path === 'kill%20me.html'));
+        const currentIdx = PROJECTS.findIndex(p => p.file === path || (p.file === 'kill-me.html' && (path === 'kill%20me.html' || path === 'kill me.html')));
         if (currentIdx === -1) return;
         if (delta < 0) {
             const next = PROJECTS[(currentIdx + 1) % PROJECTS.length];
