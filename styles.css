@@ -1015,7 +1015,8 @@ h1, h2, h3, h4, h5, h6 {
     font-size: 1rem;
     line-height: 1.5;
     max-height: 10.5em; /* limit text height so card doesn't stretch too much */
-    overflow: hidden;
+    overflow-y: auto; /* scroll inside the card when a review is longer than the limit */
+    padding-right: 4px;
 }
 .avis-author {
     display: flex;
