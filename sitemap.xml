@@ -8,17 +8,18 @@
 <!-- Pages principales -->
 <url>
   <loc>https://cinesie.com/</loc>
-  <lastmod>2025-02-20</lastmod>
+  <lastmod>2026-12-09</lastmod>
   <changefreq>weekly</changefreq>
   <priority>1.00</priority>
 </url>
 
 <url>
   <loc>https://cinesie.com/projets.html</loc>
-  <lastmod>2025-02-20</lastmod>
+  <lastmod>2026-12-09</lastmod>
   <changefreq>monthly</changefreq>
   <priority>0.90</priority>
 </url>
+
 
 <!-- ATELIERS MASQUÉS (à réactiver)
 <url>
@@ -31,151 +32,199 @@
 
 <url>
   <loc>https://cinesie.com/about.html</loc>
-  <lastmod>2025-02-20</lastmod>
+  <lastmod>2026-12-09</lastmod>
   <changefreq>monthly</changefreq>
   <priority>0.80</priority>
 </url>
 
 <url>
   <loc>https://cinesie.com/showreel.html</loc>
-  <lastmod>2025-02-20</lastmod>
+  <lastmod>2026-12-09</lastmod>
   <changefreq>monthly</changefreq>
   <priority>0.80</priority>
 </url>
 
 <url>
   <loc>https://cinesie.com/contact.html</loc>
-  <lastmod>2025-02-20</lastmod>
+  <lastmod>2026-12-09</lastmod>
   <changefreq>yearly</changefreq>
-  <priority>0.70</priority>
+  <priority>0.80</priority>
 </url>
 
-<!-- Projets récents et importants -->
-<url>
-  <loc>https://cinesie.com/terrainvaguels2.html</loc>
-  <lastmod>2026-06-14</lastmod>
-  <changefreq>yearly</changefreq>
-  <priority>0.70</priority>
-</url>
-
-<url>
-  <loc>https://cinesie.com/equilibre.html</loc>
-  <lastmod>2026-06-14</lastmod>
-  <changefreq>yearly</changefreq>
-  <priority>0.70</priority>
-</url>
-
-<url>
-  <loc>https://cinesie.com/rendre-visible-linvisible-1.html</loc>
-  <lastmod>2026-06-14</lastmod>
-  <changefreq>yearly</changefreq>
-  <priority>0.70</priority>
-</url>
-
-<url>
-  <loc>https://cinesie.com/kill-me.html</loc>
-  <lastmod>2025-02-20</lastmod>
-  <changefreq>yearly</changefreq>
-  <priority>0.70</priority>
-</url>
-
-<url>
-  <loc>https://cinesie.com/huitquestionscap.html</loc>
-  <lastmod>2025-02-20</lastmod>
-  <changefreq>yearly</changefreq>
-  <priority>0.70</priority>
-</url>
-
-<url>
-  <loc>https://cinesie.com/fdss.html</loc>
-  <lastmod>2025-02-20</lastmod>
-  <changefreq>yearly</changefreq>
-  <priority>0.70</priority>
-</url>
-
-<!-- Projets moins prioritaires (slugs) -->
-<url>
-  <loc>https://cinesie.com/terrain-vague-1.html</loc>
-  <lastmod>2026-06-14</lastmod>
-  <changefreq>yearly</changefreq>
-  <priority>0.50</priority>
-</url>
-
-<url>
-  <loc>https://cinesie.com/la-trace-asbl.html</loc>
-  <lastmod>2026-06-14</lastmod>
-  <changefreq>yearly</changefreq>
-  <priority>0.50</priority>
-</url>
-
-<url>
-  <loc>https://cinesie.com/domaine-de-wespin.html</loc>
-  <lastmod>2026-06-14</lastmod>
-  <changefreq>yearly</changefreq>
-  <priority>0.50</priority>
-</url>
-
-<url>
-  <loc>https://cinesie.com/en-soi-vers-lautre.html</loc>
-  <lastmod>2026-06-14</lastmod>
-  <changefreq>yearly</changefreq>
-  <priority>0.50</priority>
-</url>
-
-<url>
-  <loc>https://cinesie.com/la-vie-au-bout-de-chez-soi.html</loc>
-  <lastmod>2026-06-14</lastmod>
-  <changefreq>yearly</changefreq>
-  <priority>0.50</priority>
-</url>
-
-<url>
-  <loc>https://cinesie.com/souffle-de-couleurs.html</loc>
-  <lastmod>2026-06-14</lastmod>
-  <changefreq>yearly</changefreq>
-  <priority>0.50</priority>
-</url>
-
-<url>
-  <loc>https://cinesie.com/mirage-un-jour-de-fete.html</loc>
-  <lastmod>2026-06-14</lastmod>
-  <changefreq>yearly</changefreq>
-  <priority>0.50</priority>
-</url>
-
+<!-- Projets -->
 <url>
   <loc>https://cinesie.com/fnsf.html</loc>
-  <lastmod>2026-11-23</lastmod>
+  <lastmod>2026-12-09</lastmod>
   <changefreq>yearly</changefreq>
-  <priority>0.50</priority>
+  <priority>0.60</priority>
 </url>
 
 <url>
   <loc>https://cinesie.com/cire-asbl.html</loc>
-  <lastmod>2026-10-20</lastmod>
+  <lastmod>2026-12-09</lastmod>
   <changefreq>yearly</changefreq>
-  <priority>0.50</priority>
+  <priority>0.60</priority>
+</url>
+
+<url>
+  <loc>https://cinesie.com/ong-equipop.html</loc>
+  <lastmod>2026-12-09</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.60</priority>
+</url>
+
+<url>
+  <loc>https://cinesie.com/equipop.html</loc>
+  <lastmod>2026-12-09</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.60</priority>
+</url>
+
+<url>
+  <loc>https://cinesie.com/mentor-escale.html</loc>
+  <lastmod>2026-12-09</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.60</priority>
+</url>
+
+<url>
+  <loc>https://cinesie.com/nosoignons.html</loc>
+  <lastmod>2026-12-09</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.60</priority>
+</url>
+
+<url>
+  <loc>https://cinesie.com/atdquartmonde.html</loc>
+  <lastmod>2026-12-09</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.60</priority>
+</url>
+
+<url>
+  <loc>https://cinesie.com/rvi2025.html</loc>
+  <lastmod>2026-12-09</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.60</priority>
+</url>
+
+<url>
+  <loc>https://cinesie.com/rendre-visible-linvisible-1.html</loc>
+  <lastmod>2026-12-09</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.60</priority>
+</url>
+
+<url>
+  <loc>https://cinesie.com/fdss.html</loc>
+  <lastmod>2026-12-09</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.60</priority>
+</url>
+
+<url>
+  <loc>https://cinesie.com/huitquestionscap.html</loc>
+  <lastmod>2026-12-09</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.60</priority>
 </url>
 
 <url>
   <loc>https://cinesie.com/loco-asbl.html</loc>
-  <lastmod>2026-06-14</lastmod>
+  <lastmod>2026-12-09</lastmod>
   <changefreq>yearly</changefreq>
-  <priority>0.50</priority>
+  <priority>0.60</priority>
 </url>
 
 <url>
-  <loc>https://cinesie.com/leridiculenetuepas.html</loc>
-  <lastmod>2025-02-20</lastmod>
+  <loc>https://cinesie.com/la-trace-asbl.html</loc>
+  <lastmod>2026-12-09</lastmod>
   <changefreq>yearly</changefreq>
-  <priority>0.50</priority>
+  <priority>0.60</priority>
+</url>
+
+<url>
+  <loc>https://cinesie.com/domaine-de-wespin.html</loc>
+  <lastmod>2026-12-09</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.60</priority>
+</url>
+
+<url>
+  <loc>https://cinesie.com/equilibre.html</loc>
+  <lastmod>2026-12-09</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.60</priority>
+</url>
+
+<url>
+  <loc>https://cinesie.com/en-soi-vers-lautre.html</loc>
+  <lastmod>2026-12-09</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.60</priority>
 </url>
 
 <url>
   <loc>https://cinesie.com/libre.html</loc>
-  <lastmod>2025-02-20</lastmod>
+  <lastmod>2026-12-09</lastmod>
   <changefreq>yearly</changefreq>
-  <priority>0.50</priority>
+  <priority>0.60</priority>
+</url>
+
+<url>
+  <loc>https://cinesie.com/leridiculenetuepas.html</loc>
+  <lastmod>2026-12-09</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.60</priority>
+</url>
+
+<url>
+  <loc>https://cinesie.com/la-vie-au-bout-de-chez-soi.html</loc>
+  <lastmod>2026-12-09</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.60</priority>
+</url>
+
+<url>
+  <loc>https://cinesie.com/terrainvaguels2.html</loc>
+  <lastmod>2026-12-09</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.60</priority>
+</url>
+
+<url>
+  <loc>https://cinesie.com/terrain-vague-1.html</loc>
+  <lastmod>2026-12-09</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.60</priority>
+</url>
+
+<url>
+  <loc>https://cinesie.com/kill-me.html</loc>
+  <lastmod>2026-12-09</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.60</priority>
+</url>
+
+<url>
+  <loc>https://cinesie.com/adiattaprincesseeka.html</loc>
+  <lastmod>2026-12-09</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.60</priority>
+</url>
+
+<url>
+  <loc>https://cinesie.com/mirage-un-jour-de-fete.html</loc>
+  <lastmod>2026-12-09</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.60</priority>
+</url>
+
+<url>
+  <loc>https://cinesie.com/souffle-de-couleurs.html</loc>
+  <lastmod>2026-12-09</lastmod>
+  <changefreq>yearly</changefreq>
+  <priority>0.60</priority>
 </url>
 
 </urlset>

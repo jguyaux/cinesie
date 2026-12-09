@@ -38,9 +38,7 @@
   "image": "https://cinesie.com/images/equip1.jpg",
   "dateCreated": "2023-01-01",
   "creator": {
-    "@type": "Organization",
-    "name": "Cinésie Production",
-    "url": "https://cinesie.com"
+    "@id": "https://cinesie.com/#organization"
   }
 }
 </script>
@@ -49,7 +47,7 @@
     <!-- HEADER -->
     <header>
         <a href="index.html">
-            <img src="images/logo.svg" alt="Logo" class="logo">
+            <img src="images/logo.svg" alt="Logo Cinésie Production" class="logo" width="284" height="142">
         </a>
     </header>
 
@@ -68,7 +66,7 @@
                 style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;" 
                 frameborder="0" 
                 allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" 
-                allowfullscreen>
+                allowfullscreen title="Vidéo : L'Alliance Féministe Francophone au forum UE-ONG" loading="lazy">
         </iframe>
     </div>
 </div>
@@ -82,16 +80,16 @@
         <!-- Grille d'arrêts sur image -->
         <section class="image-grid">
             <div class="image-item">
-                <img src="images/equip1.jpg" alt="Tournage Alliance Féministe Francophone — Cinésie Production">
+                <img src="images/equip1.jpg" alt="Tournage Alliance Féministe Francophone — Cinésie Production" width="1920" height="1080" loading="lazy" decoding="async">
             </div>
             <div class="image-item">
-                <img src="images/equip2.jpg" alt="Tournage Alliance Féministe Francophone — Cinésie Production">
+                <img src="images/equip2.jpg" alt="Tournage Alliance Féministe Francophone — Cinésie Production" width="1920" height="1080" loading="lazy" decoding="async">
             </div>
             <div class="image-item">
-                <img src="images/equip3.jpg" alt="Tournage Alliance Féministe Francophone — Cinésie Production">
+                <img src="images/equip3.jpg" alt="Tournage Alliance Féministe Francophone — Cinésie Production" width="1920" height="1080" loading="lazy" decoding="async">
             </div>
             <div class="image-item">
-                <img src="images/equip4.jpg" alt="Tournage Alliance Féministe Francophone — Cinésie Production">
+                <img src="images/equip4.jpg" alt="Tournage Alliance Féministe Francophone — Cinésie Production" width="1920" height="1080" loading="lazy" decoding="async">
             </div>
         </section>
     </main>
@@ -105,52 +103,6 @@
         <!-- Script personnalisé -->
         <script src="scripts.js"></script>
 
-        <!-- Schema.org LocalBusiness -->
-        <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "LocalBusiness",
-            "name": "Cinésie Production",
-            "description": "Société de production audiovisuelle engagée à Bruxelles, spécialisée dans la création vidéo pour associations, ONG et entreprises de l'économie sociale.",
-            "url": "https://cinesie.com",
-            "email": "cinesieprod@gmail.com",
-            "telephone": "+32473592882",
-            "address": {
-                "@type": "PostalAddress",
-                "addressLocality": "Bruxelles",
-                "addressCountry": "BE"
-            },
-            "founders": [
-                { "@type": "Person", "name": "Emma Landet-Lacoste" },
-                { "@type": "Person", "name": "Jonas Guyaux" }
-            ],
-            "sameAs": []
-        }
-        </script>
-
-        <!-- Schema.org LocalBusiness -->
-        <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "LocalBusiness",
-            "name": "Cinésie Production",
-            "description": "Société de production audiovisuelle engagée à Bruxelles, spécialisée dans la création vidéo pour associations, ONG et entreprises de l'économie sociale.",
-            "url": "https://cinesie.com",
-            "email": "cinesieprod@gmail.com",
-            "telephone": "+32473592882",
-            "address": {
-                "@type": "PostalAddress",
-                "addressLocality": "Bruxelles",
-                "addressCountry": "BE"
-            },
-            "founders": [
-                { "@type": "Person", "name": "Emma Landet-Lacoste" },
-                { "@type": "Person", "name": "Jonas Guyaux" }
-            ],
-            "sameAs": []
-        }
-        </script>
-
     <!-- Visionneuse Modale -->
 <div id="imageModal" class="modal">
     <span class="close">&times;</span>
@@ -159,7 +111,7 @@
     <button class="prev" id="prevBtn">&#10094;</button>
     
     <!-- Image dans la modale -->
-    <img class="modal-content" id="modalImage">
+    <img class="modal-content" id="modalImage" alt="">
     
     <!-- Flèche droite -->
     <button class="next" id="nextBtn">&#10095;</button>

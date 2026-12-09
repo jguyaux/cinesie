@@ -39,9 +39,7 @@
   "embedUrl": "https://www.youtube.com/embed/0wQ1GXrfvPU",
   "uploadDate": "2025-10-17",
   "publisher": {
-    "@type": "Organization",
-    "name": "Cinésie Production",
-    "url": "https://cinesie.com"
+    "@id": "https://cinesie.com/#organization"
   }
 }
 </script>
@@ -50,7 +48,7 @@
     <!-- HEADER -->
     <header>
         <a href="index.html">
-            <img src="images/logo.svg" alt="Logo" class="logo">
+            <img src="images/logo.svg" alt="Logo Cinésie Production" class="logo" width="284" height="142">
         </a>
     </header>
 
@@ -63,7 +61,7 @@
                 <h3>Aftermovie / l'Arizona s'attaque aux pauvres plutôt qu'à la pauvreté</h3>
             </div>
             <div class="video-container responsive-square">
-                <iframe src="https://www.youtube.com/embed/0wQ1GXrfvPU" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                <iframe src="https://www.youtube.com/embed/0wQ1GXrfvPU" srcdoc="&lt;style&gt;*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#000}a{display:block;width:100%;height:100%;position:relative;cursor:pointer}img{width:100%;height:100%;object-fit:cover;display:block}span{position:absolute;top:50%;left:50%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;background:rgba(0,0,0,.6);transition:background .2s}span:after{content:&#x27;&#x27;;position:absolute;top:50%;left:50%;margin:-12px 0 0 -7px;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff}a:hover span{background:rgba(0,0,0,.85)}&lt;/style&gt;&lt;a href=&#x27;https://www.youtube.com/embed/0wQ1GXrfvPU?autoplay=1&#x27; aria-label=&#x27;Lire la vidéo : Rendre Visible l&amp;#x27;Invisible : Journée mondiale du refus de la misère&#x27;&gt;&lt;img src=&#x27;https://i.ytimg.com/vi/0wQ1GXrfvPU/maxresdefault.jpg&#x27; alt=&#x27;&#x27; onload=&quot;if(this.naturalWidth&lt;200)this.src=&#x27;https://i.ytimg.com/vi/0wQ1GXrfvPU/hqdefault.jpg&#x27;&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen title="Vidéo : Rendre Visible l&#x27;Invisible : Journée mondiale du refus de la misère"></iframe>
             </div>
             
             
@@ -76,19 +74,19 @@
         <!-- Grille d'arrêts sur image -->
         <section class="image-grid">
             <div class="image-item">
-                <img src="images/rvi1.jpg" alt="Tournage Rendre Visible l'Invisible 2025 — Cinésie Production">
+                <img src="images/rvi1.jpg" alt="Tournage Rendre Visible l'Invisible 2025 — Cinésie Production" width="1920" height="1080" loading="lazy" decoding="async">
             </div>
             <div class="image-item">
-                <img src="images/rvi2.jpg" alt="Tournage Rendre Visible l'Invisible 2025 — Cinésie Production">
+                <img src="images/rvi2.jpg" alt="Tournage Rendre Visible l'Invisible 2025 — Cinésie Production" width="1920" height="1080" loading="lazy" decoding="async">
             </div>
             <div class="image-item">
-                <img src="images/rvi3.jpg" alt="Tournage Rendre Visible l'Invisible 2025 — Cinésie Production">
+                <img src="images/rvi3.jpg" alt="Tournage Rendre Visible l'Invisible 2025 — Cinésie Production" width="1920" height="1080" loading="lazy" decoding="async">
             </div>
             <div class="image-item">
-                <img src="images/rvi4.jpg" alt="Tournage Rendre Visible l'Invisible 2025 — Cinésie Production">
+                <img src="images/rvi4.jpg" alt="Tournage Rendre Visible l'Invisible 2025 — Cinésie Production" width="1920" height="1080" loading="lazy" decoding="async">
             </div>
             <div class="image-item">
-                <img src="images/rvi5.jpg" alt="Tournage Rendre Visible l'Invisible 2025 — Cinésie Production">
+                <img src="images/rvi5.jpg" alt="Tournage Rendre Visible l'Invisible 2025 — Cinésie Production" width="1920" height="1080" loading="lazy" decoding="async">
             </div>
         </section>
     </main>
@@ -102,29 +100,6 @@
         <!-- Script personnalisé -->
         <script src="scripts.js"></script>
 
-        <!-- Schema.org LocalBusiness -->
-        <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "LocalBusiness",
-            "name": "Cinésie Production",
-            "description": "Société de production audiovisuelle engagée à Bruxelles, spécialisée dans la création vidéo pour associations, ONG et entreprises de l'économie sociale.",
-            "url": "https://cinesie.com",
-            "email": "cinesieprod@gmail.com",
-            "telephone": "+32473592882",
-            "address": {
-                "@type": "PostalAddress",
-                "addressLocality": "Bruxelles",
-                "addressCountry": "BE"
-            },
-            "founders": [
-                { "@type": "Person", "name": "Emma Landet-Lacoste" },
-                { "@type": "Person", "name": "Jonas Guyaux" }
-            ],
-            "sameAs": []
-        }
-        </script>
-
     <!-- Visionneuse Modale -->
 <div id="imageModal" class="modal">
     <span class="close">&times;</span>
@@ -133,7 +108,7 @@
     <button class="prev" id="prevBtn">&#10094;</button>
     
     <!-- Image dans la modale -->
-    <img class="modal-content" id="modalImage">
+    <img class="modal-content" id="modalImage" alt="">
     
     <!-- Flèche droite -->
     <button class="next" id="nextBtn">&#10095;</button>
