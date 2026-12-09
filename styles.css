@@ -3598,3 +3598,12 @@ h1.contact-title { margin-top: 0.83em; }
 
 /* À propos : icônes des engagements dans le style des cartes services */
 .about-value .atelier-icon { font-size: 2.5em; margin-bottom: 20px; }
+
+/* En-tête des pages services : vidéo verticale (capsules / shorts 9:16) */
+.about-video .video-container.video-vertical {
+    padding-top: 0;
+    aspect-ratio: 9 / 16;
+    width: 100%;
+    max-width: 340px;
+    margin: 0 auto;
+}
