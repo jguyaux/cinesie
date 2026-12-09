@@ -1,10 +1,22 @@
 // menu-loader.js - Charge le menu dynamiquement
+
+// Pages services (menu, footer)
+const SERVICES = [
+    { lien: 'video-associations-ong.html', titre: 'Vidéo pour associations et ONG' },
+    { lien: 'documentaire.html', titre: 'Réalisation documentaire' },
+    { lien: 'aftermovie-evenement.html', titre: 'Aftermovie et événements' },
+    { lien: 'capsules-reseaux-sociaux.html', titre: 'Capsules réseaux sociaux' },
+    { lien: 'video-presentation.html', titre: 'Vidéo de présentation' },
+    { lien: 'clip-live-session.html', titre: 'Clip et live session' },
+];
 function chargerMenu() {
     const header = document.querySelector('header');
     if (!header) return;
     
     // Trouver la page actuelle pour la classe active
     const pageActuelle = window.location.pathname.split('/').pop() || 'index.html';
+    const pagesServices = ['services.html', ...SERVICES.map(s => s.lien)];
+    const estService = pagesServices.includes(pageActuelle);
     
     const menuHTML = `
         <nav>
@@ -16,6 +28,7 @@ function chargerMenu() {
             <ul class="menu" id="menu">
                 <li><a href="index.html" ${pageActuelle === 'index.html' ? 'class="active"' : ''}>Accueil</a></li>
                 <li><a href="about.html" ${pageActuelle === 'about.html' ? 'class="active"' : ''}>À propos</a></li>
+                <li><a href="services.html" ${estService ? 'class="active"' : ''}>Services</a></li>
                 <li><a href="projets.html" ${pageActuelle === 'projets.html' ? 'class="active"' : ''}>Projets</a></li>
                 <!-- ATELIERS MASQUÉS (à réactiver) : <li><a href="ateliers.html">Ateliers</a></li> -->
                 <li><a href="contact.html" ${pageActuelle === 'contact.html' ? 'class="active"' : ''}>Contact</a></li>
@@ -70,6 +83,12 @@ function chargerFooter() {
             <div class="footer-logo">
                 <img src="images/logo.svg" alt="Cinésie Production" class="logo">
             </div>
+            <nav class="footer-services" aria-label="Nos services">
+                <p class="footer-services-title"><a href="services.html">Nos services</a></p>
+                <ul>
+                    ${SERVICES.map(s => `<li><a href="${s.lien}">${s.titre}</a></li>`).join('')}
+                </ul>
+            </nav>
             <div class="footer-info">
                 <p>Emma Landet-Lacoste, Jonas Guyaux</p>
                 <p>Production audiovisuelle à Bruxelles, Belgique</p>
