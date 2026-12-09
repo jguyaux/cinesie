@@ -2,12 +2,11 @@
 
 // Pages services (menu, footer)
 const SERVICES = [
-    { lien: 'video-associations-ong.html', titre: 'Vidéo pour associations et ONG' },
-    { lien: 'documentaire.html', titre: 'Réalisation documentaire' },
     { lien: 'aftermovie-evenement.html', titre: 'Aftermovie et événements' },
     { lien: 'capsules-reseaux-sociaux.html', titre: 'Capsules réseaux sociaux' },
     { lien: 'video-presentation.html', titre: 'Vidéo de présentation' },
     { lien: 'clip-live-session.html', titre: 'Clip et live session' },
+    { lien: 'documentaire.html', titre: 'Réalisation documentaire' },
 ];
 function chargerMenu() {
     const header = document.querySelector('header');
@@ -83,12 +82,12 @@ function chargerFooter() {
             <div class="footer-logo">
                 <img src="images/logo.svg" alt="Cinésie Production" class="logo">
             </div>
-            <nav class="footer-services" aria-label="Nos services">
+            <div class="footer-services" role="navigation" aria-label="Nos services">
                 <p class="footer-services-title"><a href="services.html">Nos services</a></p>
                 <ul>
                     ${SERVICES.map(s => `<li><a href="${s.lien}">${s.titre}</a></li>`).join('')}
                 </ul>
-            </nav>
+            </div>
             <div class="footer-info">
                 <p>Emma Landet-Lacoste, Jonas Guyaux</p>
                 <p>Production audiovisuelle à Bruxelles, Belgique</p>

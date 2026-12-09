@@ -3251,3 +3251,44 @@ h1.contact-title { margin-top: 0.83em; }
     margin-bottom: 5px;
     line-height: 1.2;
 }
+
+/* ===== Corrections d'affichage (retours du 9/12) ===== */
+/* Cartes projets (services, projets similaires) : titre + description empilés, sans chevauchement */
+.project-card .project-title.project-title-stack {
+    white-space: normal;
+    width: 90%;
+    max-width: 90%;
+    line-height: 1.2;
+}
+.project-title-stack span {
+    display: block;
+    margin-top: 6px;
+    font-size: 0.6em;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+}
+@media (max-width: 768px) {
+    .project-title-stack span { font-size: 0.75em; }
+}
+
+/* Accueil : titres de section moins imposants */
+.section-header { margin-bottom: 35px; }
+.section-header h2 { font-size: 1.6em; letter-spacing: 2px; margin-bottom: 12px; }
+.section-header p { font-size: 1.05em; }
+@media (max-width: 768px) {
+    .section-header h2 { font-size: 1.3em; }
+}
+
+/* Pages services : titres plus sobres */
+.service-hero h1 { font-size: 1.6em; margin-bottom: 20px; }
+.service-section h2 { font-size: 1.25em; }
+@media (max-width: 768px) {
+    .service-hero h1 { font-size: 1.3em; }
+    .service-section h2 { font-size: 1.1em; }
+}
+
+/* Portfolio : en-tête compact pour arriver directement aux projets */
+.page-heading { padding-top: 20px; }
+.page-heading h1 { font-size: 1.2em; letter-spacing: 1.5px; }
+.page-heading .page-intro { font-size: 0.9em; line-height: 1.5; margin-top: 6px; color: #888; }
+.page-heading + .filters-section { padding-top: 0; }

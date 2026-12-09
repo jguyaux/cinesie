@@ -38,7 +38,7 @@ function chargerProjetsParCategorie() {
     ];
 
     const categories = [
-        { id: 'associations', label: 'Associations & ONG', service: 'video-associations-ong.html' },
+        { id: 'associations', label: 'Associations & ONG', service: 'services.html' },
         { id: 'artistique', label: 'Artistique', service: 'clip-live-session.html' },
         { id: 'documentaire', label: 'Documentaire', service: 'documentaire.html' },
     ];
