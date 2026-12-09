@@ -717,3 +717,39 @@ document.addEventListener('DOMContentLoaded', function () {
         track.addEventListener('scroll', function () { count.textContent = (current() + 1) + ' / ' + pages; });
     });
 });
+
+// Pages projets : galeries de vidéos (plusieurs vidéos) avec flèches et compteur
+document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('[data-video-gallery]').forEach(function (gallery) {
+        var track = gallery.querySelector('.video-gallery-track');
+        if (!track) return;
+        var svg = function (dir) {
+            return '<svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">' + (dir === 'prev'
+                ? '<line x1="30" y1="20" x2="10" y2="20" stroke="#333" stroke-width="1.5"/><polyline points="18,12 10,20 18,28" fill="none" stroke="#333" stroke-width="1.5"/>'
+                : '<line x1="10" y1="20" x2="30" y2="20" stroke="#333" stroke-width="1.5"/><polyline points="22,12 30,20 22,28" fill="none" stroke="#333" stroke-width="1.5"/>') + '</svg>';
+        };
+        var header = document.createElement('div');
+        header.className = 'carousel-header carousel-header-right image-carousel-header';
+        header.innerHTML = '<span class="image-carousel-count"></span><div class="carousel-nav-btns">' +
+            '<button class="carousel-prev" aria-label="Vidéos précédentes">' + svg('prev') + '</button>' +
+            '<button class="carousel-next" aria-label="Vidéos suivantes">' + svg('next') + '</button></div>';
+        gallery.insertBefore(header, track);
+        var count = header.querySelector('.image-carousel-count');
+        var pages = function () { return Math.max(1, Math.round(track.scrollWidth / track.clientWidth)); };
+        var current = function () { return Math.min(pages() - 1, Math.round(track.scrollLeft / track.clientWidth)); };
+        var update = function () {
+            var p = pages();
+            header.style.display = p > 1 ? '' : 'none';   // tout tient à l'écran : pas de flèches
+            count.textContent = (current() + 1) + ' / ' + p;
+        };
+        var go = function (n) {
+            var p = pages();
+            track.scrollTo({ left: ((n + p) % p) * track.clientWidth, behavior: 'smooth' });
+        };
+        header.querySelector('.carousel-prev').addEventListener('click', function () { go(current() - 1); });
+        header.querySelector('.carousel-next').addEventListener('click', function () { go(current() + 1); });
+        track.addEventListener('scroll', update);
+        window.addEventListener('resize', update);
+        update();
+    });
+});

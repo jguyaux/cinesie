@@ -3744,3 +3744,44 @@ h2.project-h2.image-grid-title {
     .project-stills { margin-top: 40px; padding: 35px 0 40px; }
     .project-page .project-more { margin-top: 40px; padding-bottom: 40px; }
 }
+
+/* ===== Pages projets : galeries de vidéos (plusieurs vidéos) ===== */
+.video-gallery { width: 100%; }
+.video-gallery + .video-gallery { margin-top: 10px; }
+.video-gallery-track {
+    --gap: 16px;
+    --per-view: 1;
+    display: flex;
+    gap: var(--gap);
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+}
+.video-gallery-track::-webkit-scrollbar { display: none; }
+.video-gallery-item {
+    flex: 0 0 calc((100% - (var(--per-view) - 1) * var(--gap)) / var(--per-view));
+    scroll-snap-align: start;
+}
+.video-gallery-item .video-container { width: 100%; }
+/* Vidéos horizontales : une à la fois, en grand */
+.video-gallery-long .video-gallery-track { --per-view: 1; }
+.video-gallery-long .video-container { padding-top: 56.25%; }
+/* Capsules verticales : 4 à la fois */
+.video-gallery-short .video-gallery-track { --per-view: 4; }
+.video-gallery-short .video-container { padding-top: 177.78%; }
+@media (max-width: 768px) {
+    .video-gallery-short .video-gallery-track { --per-view: 2; --gap: 10px; }
+}
+/* ONG Equipop : publications Instagram côte à côte sous la vidéo */
+.video-insta-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 400px));
+    justify-content: center;
+    gap: 24px;
+    width: 100%;
+}
+.video-insta-row .instagram-media { width: 100% !important; }
+@media (max-width: 768px) {
+    .video-insta-row { grid-template-columns: minmax(0, 400px); }
+}
