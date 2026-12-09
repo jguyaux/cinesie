@@ -72,6 +72,7 @@ function chargerFooter() {
             </div>
             <div class="footer-info">
                 <p>Emma Landet-Lacoste, Jonas Guyaux</p>
+                <p>Production audiovisuelle à Bruxelles, Belgique</p>
                 <p><a href="mailto:cinesieprod@gmail.com" style="color:inherit;text-decoration:none;">cinesieprod@gmail.com</a></p>
                 <p>
                     <a href="https://instagram.com/cinesie.prod" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">
