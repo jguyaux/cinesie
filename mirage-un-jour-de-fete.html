@@ -30,14 +30,48 @@
   }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://cinesie.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Projets",
+      "item": "https://cinesie.com/projets.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Mirage, un jour de fête",
+      "item": "https://cinesie.com/mirage-un-jour-de-fete.html"
+    }
+  ]
+}
+</script>
 </head>
 <body>
     <header><a href="index.html"><img src="images/logo.svg" alt="Logo Cinésie Production" class="logo" width="284" height="142"></a></header>
     <main class="project-page">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane"><ol><li><a href="index.html">Accueil</a></li><li><a href="projets.html">Projets</a></li><li aria-current="page">Mirage, un jour de fête</li></ol></nav>
         <section class="project-details">
             <div class="project-title"><h1>Mirage - Un jour de fête</h1><h3>Aftermovie d'une résidence de la compagnie Dyptik.</h3></div>
             <div class="video-container"><iframe src="https://www.youtube.com/embed/NnM2_pCmXEM" srcdoc="&lt;style&gt;*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#000}a{display:block;width:100%;height:100%;position:relative;cursor:pointer}img{width:100%;height:100%;object-fit:cover;display:block}span{position:absolute;top:50%;left:50%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;background:rgba(0,0,0,.6);transition:background .2s}span:after{content:&#x27;&#x27;;position:absolute;top:50%;left:50%;margin:-12px 0 0 -7px;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff}a:hover span{background:rgba(0,0,0,.85)}&lt;/style&gt;&lt;a href=&#x27;https://www.youtube.com/embed/NnM2_pCmXEM?autoplay=1&#x27; aria-label=&#x27;Lire la vidéo : Mirage - Un jour de fête&#x27;&gt;&lt;img src=&#x27;https://i.ytimg.com/vi/NnM2_pCmXEM/maxresdefault.jpg&#x27; alt=&#x27;&#x27; onload=&quot;if(this.naturalWidth&lt;200)this.src=&#x27;https://i.ytimg.com/vi/NnM2_pCmXEM/hqdefault.jpg&#x27;&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen title="Vidéo : Mirage - Un jour de fête"></iframe></div>
-            <div class="project-description"><p> Réalisation: Emma Landet-Lacoste </p></div>
+            <div class="project-description">
+                <h2 class="project-h2">Le projet</h2>
+                <p>Aftermovie d'une résidence de la compagnie de danse Dyptik.</p>
+                <h2 class="project-h2">Notre approche</h2>
+                <p><strong>Réalisation :</strong> Emma Landet-Lacoste</p>
+                <!-- TODO CINESIE: à compléter — décrire votre approche (intention, dispositif de tournage, temps passé sur le terrain…) -->
+                <!-- TODO CINESIE: à compléter — section « Diffusion » : où la vidéo a-t-elle été diffusée (site, réseaux, projection, événement) ? -->
+            </div>
         </section>
         <section class="image-grid">
             <div class="image-item">
@@ -73,6 +107,51 @@
             <div class="image-item">
                 <img src="images/Mirage8.png" alt="Tournage Mirage, un jour de fête — Cinésie Production" width="1919" height="1079" loading="lazy" decoding="async">
             </div>
+        </section>
+
+        <!-- Projets similaires, service et contact -->
+        <section class="project-more">
+            <h2 class="project-h2">Projets similaires</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <a href="en-soi-vers-lautre.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/projet6.jpg" alt="En soi, vers l'autre — documentaire sur la compagnie dyptik" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/Dyptik 02.png" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">En soi, vers l'autre</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Documentaire sur la compagnie Dyptik</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="project-card">
+                    <a href="leridiculenetuepas.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/Bubble 01.png" alt="Le ridicule ne tue pas... — documentaire" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/Bubble 03.png" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">Le ridicule ne tue pas...</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Documentaire</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="project-card">
+                    <a href="souffle-de-couleurs.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/projet8-image1.jpg" alt="Souffle de couleurs — portrait d'artiste" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/projet8-image6.jpg" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">Souffle de couleurs</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Portrait d'artiste</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <p class="project-service-link">Un événement à filmer ? <a href="aftermovie-evenement.html">Découvrez notre approche de l'aftermovie et de la captation d'événement</a>.</p>
+            <a href="contact.html" class="cta-button">Parlons de votre projet</a>
         </section>
     </main>
     <footer><p>Emma Landet-Lacoste, Jonas Guyaux - cinesieprod@gmail.com</p><p>&copy; 2024 Cinésie Production - Tous droits réservés.</p></footer>

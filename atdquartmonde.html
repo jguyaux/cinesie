@@ -42,6 +42,32 @@
   }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://cinesie.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Projets",
+      "item": "https://cinesie.com/projets.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "ATD Quart Monde",
+      "item": "https://cinesie.com/atdquartmonde.html"
+    }
+  ]
+}
+</script>
 </head>
 <body>
     <!-- HEADER -->
@@ -53,6 +79,7 @@
 
     <!-- Contenu du projet -->
     <main class="project-page">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane"><ol><li><a href="index.html">Accueil</a></li><li><a href="projets.html">Projets</a></li><li aria-current="page">ATD Quart Monde</li></ol></nav>
         <!-- Section vidéo et description -->
         <section class="project-details">
             <div class="project-title">
@@ -65,8 +92,14 @@
             
             
             <div class="project-description">
-                <p>Réalisation d'une vidéo de témoignage (format long et court) pour l'association ATD Quart Monde qui lutte contre la pauvreté à partir du vécu des personnes qui la vivent. L'objectif de la vidéo était de mettre en lumière l'injustice qui amène les enfants des familles précarisées à être orientés dans l'enseignement spécialisé. Le point de vue est celui d'une maman, Jessica, qui raconte comment elle n'a pas été consultée dans les réflexions et décisions prises autour de son enfant. 3 fois plus d'élèves issus de milieux précaires sont orientés vers le spécialisé. L'enseignement en Belgique est dans les plus inégalitaires d'Europe...</p>
-                <p>Réalisation: Jonas Guyaux et Emma Landet-Lacoste</p>
+                <h2 class="project-h2">Le projet</h2>
+                <p>Réalisation d'une vidéo de témoignage pour l'association ATD Quart Monde, qui lutte contre la pauvreté à partir du vécu des personnes qui la vivent. L'objectif de la vidéo était de mettre en lumière l'injustice qui amène les enfants des familles précarisées à être orientés dans l'enseignement spécialisé.</p>
+                <p>Trois fois plus d'élèves issus de milieux précaires sont orientés vers le spécialisé. L'enseignement en Belgique est parmi les plus inégalitaires d'Europe…</p>
+                <h2 class="project-h2">Notre approche</h2>
+                <p>Le point de vue est celui d'une maman, Jessica, qui raconte comment elle n'a pas été consultée dans les réflexions et décisions prises autour de son enfant.</p>
+                <p><strong>Réalisation :</strong> Jonas Guyaux et Emma Landet-Lacoste</p>
+                <h2 class="project-h2">Diffusion</h2>
+                <p>La vidéo existe en deux versions : un format long et un format court.</p>
             </div>
         </section>        
 
@@ -91,6 +124,51 @@
                 <img src="images/atd10.jpg" alt="Tournage ATD Quart Monde — Cinésie Production" width="3840" height="2160" loading="lazy" decoding="async">
             </div>
             
+        </section>
+
+        <!-- Projets similaires, service et contact -->
+        <section class="project-more">
+            <h2 class="project-h2">Projets similaires</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <a href="rvi2025.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/rvi6.jpg" alt="Rendre Visible l'Invisible — aftermovie 2025" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/rvi7.jpg" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">Rendre Visible l'Invisible</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Aftermovie 2025</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="project-card">
+                    <a href="cire-asbl.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/cire2.jpg" alt="CIRÉ ASBL — capsules « la machine à expulser »" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/cire1.jpg" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">CIRÉ ASBL</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Capsules « La machine à expulser »</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="project-card">
+                    <a href="mentor-escale.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/mentorescale5.jpg" alt="Mentor-Escale — vidéo de présentation" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/mentorescale2.jpg" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">Mentor-Escale</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Vidéo de présentation</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <p class="project-service-link">Un projet vidéo pour votre association ? <a href="video-associations-ong.html">Découvrez nos vidéos pour associations et ONG</a>.</p>
+            <a href="contact.html" class="cta-button">Parlons de votre projet</a>
         </section>
     </main>
 

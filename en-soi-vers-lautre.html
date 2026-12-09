@@ -29,6 +29,32 @@
   }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://cinesie.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Projets",
+      "item": "https://cinesie.com/projets.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "En soi, vers l'autre",
+      "item": "https://cinesie.com/en-soi-vers-lautre.html"
+    }
+  ]
+}
+</script>
 </head>
 <body>
     <header>
@@ -38,6 +64,7 @@
     </header>
 
     <main class="project-page">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane"><ol><li><a href="index.html">Accueil</a></li><li><a href="projets.html">Projets</a></li><li aria-current="page">En soi, vers l'autre</li></ol></nav>
         <section class="project-details">
             <div class="project-title">
                 <h1>En soi, vers l'autre</h1>
@@ -47,9 +74,13 @@
                 <img src="images/Dyptik 01.png" alt="Image de couverture — En soi vers l'autre" width="1919" height="1079" loading="lazy" decoding="async">
             </div>
             <div class="project-description">
-                <p><strong>Synopsis : </strong>Bouleversée par la compagnie de danse Dyptik que j’ai rencontrée en 2018, je décide de les suivre et de décortiquer leur processus créatif afin de comprendre comment ils font pour susciter autant d’émotion. Pour cela, nous allons nous plonger au coeur de cette compagnie, que ce soit dans les temps de recherches et de travail, ou dans leurs différentes créations.</p>
-                <p><strong> Réalisation : </strong> Emma Landet-Lacoste / Participation : Compagnie Dyptik (Souhail Marchiche et Mehdi Meghari) / Musique : Patrick De Oliveira</p>
-                <p><strong>Sélectionné au Brussels Short Film Festival 2025 et Faito Doc International School Film Festival en Italie</strong></p>
+                <h2 class="project-h2">Le projet</h2>
+                <p><strong>Synopsis :</strong> Bouleversée par la compagnie de danse Dyptik que j'ai rencontrée en 2018, je décide de les suivre et de décortiquer leur processus créatif afin de comprendre comment ils font pour susciter autant d'émotion. Pour cela, nous allons nous plonger au cœur de cette compagnie, que ce soit dans les temps de recherche et de travail, ou dans leurs différentes créations.</p>
+                <h2 class="project-h2">Notre approche</h2>
+                <p><strong>Réalisation :</strong> Emma Landet-Lacoste / <strong>Participation :</strong> Compagnie Dyptik (Souhail Marchiche et Mehdi Meghari) / <strong>Musique :</strong> Patrick De Oliveira</p>
+                <h2 class="project-h2">Sélections</h2>
+                <p>Sélectionné au <strong>Brussels Short Film Festival 2025</strong> et au <strong>Faito Doc International School Film Festival</strong> en Italie.</p>
+                <!-- TODO CINESIE: à compléter — décrire votre approche (intention, dispositif de tournage, temps passé sur le terrain…) -->
             </div>
         </section>
 
@@ -111,6 +142,51 @@
             <div class="image-item">
                 <img src="images/Dyptik-22.jpg" alt="Tournage En soi vers l'autre — Cinésie Production" width="1080" height="1350" loading="lazy" decoding="async">
             </div>
+        </section>
+
+        <!-- Projets similaires, service et contact -->
+        <section class="project-more">
+            <h2 class="project-h2">Projets similaires</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <a href="mirage-un-jour-de-fete.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/projet9.jpg" alt="Mirage, un jour de fête — aftermovie de résidence" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/Mirage 01.png" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">Mirage, un jour de fête</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Aftermovie de résidence</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="project-card">
+                    <a href="leridiculenetuepas.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/Bubble 01.png" alt="Le ridicule ne tue pas... — documentaire" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/Bubble 03.png" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">Le ridicule ne tue pas...</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Documentaire</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="project-card">
+                    <a href="equilibre.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/projet5.jpg" alt="Équilibre — documentaire" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/projet5-image8.jpg" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">Équilibre</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Documentaire</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <p class="project-service-link">Un projet de documentaire ? <a href="documentaire.html">Découvrez notre approche de la réalisation documentaire</a>.</p>
+            <a href="contact.html" class="cta-button">Parlons de votre projet</a>
         </section>
     </main>
 

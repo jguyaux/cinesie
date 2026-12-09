@@ -42,6 +42,32 @@
   }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://cinesie.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Projets",
+      "item": "https://cinesie.com/projets.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Alliance Féministe Francophone",
+      "item": "https://cinesie.com/equipop.html"
+    }
+  ]
+}
+</script>
 </head>
 <body>
     <!-- HEADER -->
@@ -53,6 +79,7 @@
 
     <!-- Contenu du projet -->
     <main class="project-page">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane"><ol><li><a href="index.html">Accueil</a></li><li><a href="projets.html">Projets</a></li><li aria-current="page">Alliance Féministe Francophone</li></ol></nav>
         <!-- Section vidéo et description -->
         <section class="project-details">
             <div class="project-title">
@@ -72,8 +99,13 @@
 </div>
             
             <div class="project-description">
-                <p>Vidéo réalisée pour l'ONG Equipop et l'Alliance Féministe Francophone lors du Forum UE-ONG pour les droits humains</p>
-                <p>Réalisation: Jonas Guyaux et Emma Landet-Lacoste</p>
+                <h2 class="project-h2">Le projet</h2>
+                <p>Vidéo réalisée pour l'ONG Equipop et l'Alliance Féministe Francophone lors du Forum UE-ONG pour les droits humains.</p>
+                <h2 class="project-h2">Notre approche</h2>
+                <p>Une capsule pour les réseaux sociaux, sous forme de reportage.</p>
+                <p><strong>Réalisation :</strong> Jonas Guyaux et Emma Landet-Lacoste</p>
+                <!-- TODO CINESIE: à compléter — décrire votre approche (intention, dispositif de tournage, temps passé sur le terrain…) -->
+                <!-- TODO CINESIE: à compléter — section « Diffusion » : où la vidéo a-t-elle été diffusée (site, réseaux, projection, événement) ? -->
             </div>
         </section>        
 
@@ -91,6 +123,51 @@
             <div class="image-item">
                 <img src="images/equip4.jpg" alt="Tournage Alliance Féministe Francophone — Cinésie Production" width="1920" height="1080" loading="lazy" decoding="async">
             </div>
+        </section>
+
+        <!-- Projets similaires, service et contact -->
+        <section class="project-more">
+            <h2 class="project-h2">Projets similaires</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <a href="ong-equipop.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/EQUIPOP1.jpg" alt="ONG Equipop — capsules réseaux sociaux" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/EQUIPOP2.jpg" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">ONG Equipop</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Capsules réseaux sociaux</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="project-card">
+                    <a href="fnsf.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/fnsf3.jpg" alt="Solidarité Femmes — capsules et aftermovie" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/fnsf1.jpg" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">Solidarité Femmes</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Capsules et aftermovie</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="project-card">
+                    <a href="rvi2025.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/rvi6.jpg" alt="Rendre Visible l'Invisible — aftermovie 2025" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/rvi7.jpg" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">Rendre Visible l'Invisible</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Aftermovie 2025</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <p class="project-service-link">Un événement à filmer ? <a href="aftermovie-evenement.html">Découvrez notre approche de l'aftermovie et de la captation d'événement</a>.</p>
+            <a href="contact.html" class="cta-button">Parlons de votre projet</a>
         </section>
     </main>
 

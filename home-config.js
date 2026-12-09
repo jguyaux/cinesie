@@ -38,9 +38,9 @@ function chargerProjetsParCategorie() {
     ];
 
     const categories = [
-        { id: 'associations', label: 'Associations & ONG' },
-        { id: 'artistique', label: 'Artistique' },
-        { id: 'documentaire', label: 'Documentaire' },
+        { id: 'associations', label: 'Associations & ONG', service: 'video-associations-ong.html' },
+        { id: 'artistique', label: 'Artistique', service: 'clip-live-session.html' },
+        { id: 'documentaire', label: 'Documentaire', service: 'documentaire.html' },
     ];
 
     categories.forEach(function (cat) {
@@ -64,7 +64,7 @@ function chargerProjetsParCategorie() {
         container.insertAdjacentHTML('beforeend', `
             <div class="projet-carousel">
                 <div class="carousel-header">
-                    <h3 class="carousel-label">${cat.label}</h3>
+                    <h3 class="carousel-label"><a href="${cat.service}">${cat.label}</a></h3>
                     <div class="carousel-nav-btns">
                         <button class="carousel-prev" aria-label="Précédent">
                             <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">

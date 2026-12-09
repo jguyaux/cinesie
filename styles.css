@@ -3177,3 +3177,67 @@ h1.contact-title { margin-top: 0.83em; }
 @media (max-width: 768px) {
     .footer-services { text-align: center; }
 }
+
+/* ===== Pages projets : sections H2, projets similaires (SEO, phase 4) ===== */
+.project-description h2.project-h2,
+.project-more h2.project-h2 {
+    font-size: 1.2em;
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #333;
+    margin: 30px 0 10px;
+}
+.project-description h2.project-h2:first-child { margin-top: 10px; }
+.project-more {
+    max-width: 1400px;
+    margin: 40px auto 0;
+    padding: 0 20px 20px;
+    text-align: center;
+}
+.project-more .projects-grid { padding: 0; margin: 20px 0 30px; }
+.project-service-link {
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 25px;
+}
+.project-service-link a { color: #333; border-bottom: 1px solid currentColor; text-decoration: none; padding-bottom: 2px; }
+@media (max-width: 768px) {
+    .project-more .projects-grid { grid-template-columns: 1fr; }
+}
+.project-page .breadcrumb { max-width: 1400px; }
+
+/* Accueil : « Notre mission » passe de H3 à H2 (même apparence) */
+.about-text h2 { font-size: 1.8em; margin-bottom: 20px; color: #333; }
+/* Titres de carrousels liés aux pages services */
+.carousel-label a { color: inherit; text-decoration: none; }
+.carousel-label a:hover { text-decoration: underline; }
+
+/* Portfolio : intro sous le H1 */
+.page-heading .page-intro {
+    max-width: 800px;
+    padding: 0 20px;
+    margin: 15px 0 0;
+    font-size: 1.05em;
+    line-height: 1.7;
+    color: #666;
+}
+.page-heading .page-intro a,
+.portfolio-cta-services a,
+.contact-services a { color: #333; }
+.portfolio-cta-services { margin-top: 15px !important; font-size: 0.95em !important; }
+/* Contact : infos pratiques */
+.contact-infos {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto 25px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 30px;
+    font-size: 1.1em;
+    color: #555;
+}
+.contact-infos i { margin-right: 6px; opacity: 0.7; }
+.contact-infos a { color: #333; }
+.contact-services { max-width: 700px; margin: 30px auto 0; color: #555; line-height: 1.7; }

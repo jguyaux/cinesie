@@ -43,6 +43,32 @@
   }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://cinesie.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Projets",
+      "item": "https://cinesie.com/projets.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Domaine de Wespin",
+      "item": "https://cinesie.com/domaine-de-wespin.html"
+    }
+  ]
+}
+</script>
 </head>
 <body>
     <!-- HEADER -->
@@ -54,6 +80,7 @@
 
     <!-- Contenu du projet -->
     <main class="project-page">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane"><ol><li><a href="index.html">Accueil</a></li><li><a href="projets.html">Projets</a></li><li aria-current="page">Domaine de Wespin</li></ol></nav>
         <!-- Section vidéo et description -->
         <section class="project-details">
             <div class="project-title">
@@ -65,7 +92,12 @@
                 <iframe src="https://www.youtube.com/embed/Bdhna17B9pM" srcdoc="&lt;style&gt;*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#000}a{display:block;width:100%;height:100%;position:relative;cursor:pointer}img{width:100%;height:100%;object-fit:cover;display:block}span{position:absolute;top:50%;left:50%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;background:rgba(0,0,0,.6);transition:background .2s}span:after{content:&#x27;&#x27;;position:absolute;top:50%;left:50%;margin:-12px 0 0 -7px;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff}a:hover span{background:rgba(0,0,0,.85)}&lt;/style&gt;&lt;a href=&#x27;https://www.youtube.com/embed/Bdhna17B9pM?autoplay=1&#x27; aria-label=&#x27;Lire la vidéo : Domaine de Wespin&#x27;&gt;&lt;img src=&#x27;https://i.ytimg.com/vi/Bdhna17B9pM/maxresdefault.jpg&#x27; alt=&#x27;&#x27; onload=&quot;if(this.naturalWidth&lt;200)this.src=&#x27;https://i.ytimg.com/vi/Bdhna17B9pM/hqdefault.jpg&#x27;&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen title="Vidéo : Domaine de Wespin"></iframe>
             </div>
             <div class="project-description">
-                <p>Vidéo réalisée pour le crowdfunding du Domaine de Wespin. <br> <strong> Réalisation : </strong> Jonas Guyaux et Emma Landet-Lacoste (Cinésie Production)</p>
+                <h2 class="project-h2">Le projet</h2>
+                <p>Vidéo réalisée pour le crowdfunding du Domaine de Wespin.</p>
+                <h2 class="project-h2">Notre approche</h2>
+                <p><strong>Réalisation :</strong> Jonas Guyaux et Emma Landet-Lacoste (Cinésie Production)</p>
+                <!-- TODO CINESIE: à compléter — décrire votre approche (intention, dispositif de tournage, temps passé sur le terrain…) -->
+                <!-- TODO CINESIE: à compléter — section « Diffusion » : où la vidéo a-t-elle été diffusée (site, réseaux, projection, événement) ? -->
             </div>
         </section>
         
@@ -90,6 +122,51 @@
             <div class="image-item">
                 <img src="images/projet4-image6.jpg" alt="Tournage Domaine de Wespin — Cinésie Production" width="3840" height="2160" loading="lazy" decoding="async">
             </div>
+        </section>
+
+        <!-- Projets similaires, service et contact -->
+        <section class="project-more">
+            <h2 class="project-h2">Projets similaires</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <a href="loco-asbl.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/loco7.jpg" alt="Loco ASBL — vidéo promotionnelle" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/loco12.jpg" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">Loco ASBL</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Vidéo promotionnelle</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="project-card">
+                    <a href="nosoignons.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/nosoignons21.jpg" alt="Nos Oignons ASBL — vidéo de présentation" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/nosoignons9.jpg" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">Nos Oignons ASBL</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Vidéo de présentation</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="project-card">
+                    <a href="la-trace-asbl.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/projet3.jpg" alt="La Trace ASBL — vidéo de présentation" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/projet3-image4.webp" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">La Trace ASBL</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Vidéo de présentation</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <p class="project-service-link">Besoin de présenter votre association ? <a href="video-presentation.html">Découvrez notre approche de la vidéo de présentation</a>.</p>
+            <a href="contact.html" class="cta-button">Parlons de votre projet</a>
         </section>
     </main>
 

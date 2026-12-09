@@ -43,6 +43,32 @@
   }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://cinesie.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Projets",
+      "item": "https://cinesie.com/projets.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Équilibre",
+      "item": "https://cinesie.com/equilibre.html"
+    }
+  ]
+}
+</script>
 </head>
 <body>
     <!-- HEADER -->
@@ -54,6 +80,7 @@
 
     <!-- Contenu du projet -->
     <main class="project-page">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane"><ol><li><a href="index.html">Accueil</a></li><li><a href="projets.html">Projets</a></li><li aria-current="page">Équilibre</li></ol></nav>
         <!-- Section vidéo et description -->
         <section class="project-details">
             <div class="project-title">
@@ -66,10 +93,14 @@
                 <iframe src="https://www.youtube.com/embed/8OHkxauPAIs" srcdoc="&lt;style&gt;*{margin:0;padding:0;box-sizing:border-box}html,body{height:100%;overflow:hidden;background:#000}a{display:block;width:100%;height:100%;position:relative;cursor:pointer}img{width:100%;height:100%;object-fit:cover;display:block}span{position:absolute;top:50%;left:50%;width:68px;height:68px;margin:-34px 0 0 -34px;border-radius:50%;background:rgba(0,0,0,.6);transition:background .2s}span:after{content:&#x27;&#x27;;position:absolute;top:50%;left:50%;margin:-12px 0 0 -7px;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff}a:hover span{background:rgba(0,0,0,.85)}&lt;/style&gt;&lt;a href=&#x27;https://www.youtube.com/embed/8OHkxauPAIs?autoplay=1&#x27; aria-label=&#x27;Lire la vidéo : Équilibre&#x27;&gt;&lt;img src=&#x27;https://i.ytimg.com/vi/8OHkxauPAIs/maxresdefault.jpg&#x27; alt=&#x27;&#x27; onload=&quot;if(this.naturalWidth&lt;200)this.src=&#x27;https://i.ytimg.com/vi/8OHkxauPAIs/hqdefault.jpg&#x27;&quot;&gt;&lt;span&gt;&lt;/span&gt;&lt;/a&gt;" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen title="Vidéo : Équilibre"></iframe>
             </div>
             <div class="project-description">
-                <p> <strong>Synopsis : </strong> Pamela partage sa vie entre la ville et la montagne. Pour elle, se mouvoir « entre ciel et terre » n’est pas un passe-temps. Il y a dans ces paysages quelque chose d’essentiel avec lequel elle a besoin de renouer. Dialogue avec soi. Dialogue avec l’environnement. La montagne peut-elle nous aider à retrouver des équilibres perdus ?</P>
-                    <p><strong> Réalisation: </strong>Jonas Guyaux / <strong> Assistante réalisation : </strong> Emma Landet-Lacoste / <strong> Avec </strong> Pamela Ghislain, Carmen Lonfat, Christophher Stalmans / <strong> BO : </strong> Peperstreet Project (Jérôme Dejean & Christophe Janssen) / <strong> Avec le soutien </strong> du Club Alpin Belge Bruxelles Brabant et du camp de base </p>
-                    <p><strong>Sélectionné au Young Filmmakers Festival de Bruxelles en 2025</strong></p>
-                     <p><strong>Sélectionné au Festival des Femmes en Montagne de Annecy en 2025</strong></p>
+                <h2 class="project-h2">Le projet</h2>
+                <p><strong>Synopsis :</strong> Pamela partage sa vie entre la ville et la montagne. Pour elle, se mouvoir « entre ciel et terre » n'est pas un passe-temps. Il y a dans ces paysages quelque chose d'essentiel avec lequel elle a besoin de renouer. Dialogue avec soi. Dialogue avec l'environnement. La montagne peut-elle nous aider à retrouver des équilibres perdus ?</p>
+                <h2 class="project-h2">Notre approche</h2>
+                <p><strong> Réalisation: </strong>Jonas Guyaux / <strong> Assistante réalisation : </strong> Emma Landet-Lacoste / <strong> Avec </strong> Pamela Ghislain, Carmen Lonfat, Christophher Stalmans / <strong> BO : </strong> Peperstreet Project (Jérôme Dejean & Christophe Janssen) / <strong> Avec le soutien </strong> du Club Alpin Belge Bruxelles Brabant et du camp de base </p>
+                <h2 class="project-h2">Sélections</h2>
+                <p>Sélectionné au <strong>Young Filmmakers Festival de Bruxelles</strong> en 2025.</p>
+                <p>Sélectionné au <strong>Festival des Femmes en Montagne d'Annecy</strong> en 2025.</p>
+                <!-- TODO CINESIE: à compléter — décrire votre approche (intention, dispositif de tournage, temps passé sur le terrain…) -->
             </div>
         </section>        
 
@@ -117,6 +148,51 @@
             <div class="video-container image-placeholder">
                 <img src="images/projet5-image15.JPG" alt="Image de couverture — Équilibre (documentaire)" width="1536" height="2048" loading="lazy" decoding="async">
             </div>
+        </section>
+
+        <!-- Projets similaires, service et contact -->
+        <section class="project-more">
+            <h2 class="project-h2">Projets similaires</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <a href="la-vie-au-bout-de-chez-soi.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/projet7.png" alt="La vie au bout de chez soi — documentaire" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/projet7-image2.png" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">La vie au bout de chez soi</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Documentaire</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="project-card">
+                    <a href="libre.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/Libre-image4.png" alt="Libre — portrait documentaire" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/Libre-image1.png" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">Libre</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Portrait documentaire</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="project-card">
+                    <a href="en-soi-vers-lautre.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/projet6.jpg" alt="En soi, vers l'autre — documentaire sur la compagnie dyptik" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/Dyptik 02.png" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">En soi, vers l'autre</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Documentaire sur la compagnie Dyptik</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <p class="project-service-link">Un projet de documentaire ? <a href="documentaire.html">Découvrez notre approche de la réalisation documentaire</a>.</p>
+            <a href="contact.html" class="cta-button">Parlons de votre projet</a>
         </section>
     </main>
 

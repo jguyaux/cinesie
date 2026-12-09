@@ -42,6 +42,32 @@
   }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://cinesie.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Projets",
+      "item": "https://cinesie.com/projets.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "CIRÉ ASBL",
+      "item": "https://cinesie.com/cire-asbl.html"
+    }
+  ]
+}
+</script>
 </head>
 <body>
     <!-- HEADER -->
@@ -53,6 +79,7 @@
 
     <!-- Contenu du projet -->
     <main class="project-page">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane"><ol><li><a href="index.html">Accueil</a></li><li><a href="projets.html">Projets</a></li><li aria-current="page">CIRÉ ASBL</li></ol></nav>
         <!-- Section vidéo et description -->
         <section class="project-details">
             <div class="project-title">
@@ -101,8 +128,13 @@
             </div>
 
             <div class="project-description">
-                <p>La machine à expulser : réalisation d'une série de capsules vidéo pour le CIRÉ ASBL.</p>
-                <p>Réalisation: Jonas Guyaux et Emma Landet-Lacoste</p>
+                <h2 class="project-h2">Le projet</h2>
+                <p>« La machine à expulser » : réalisation d'une série de capsules vidéo pour le CIRÉ ASBL.</p>
+                <h2 class="project-h2">Notre approche</h2>
+                <p>Une série de capsules courtes au format vertical (9:16), pensées pour les réseaux sociaux.</p>
+                <p><strong>Réalisation :</strong> Jonas Guyaux et Emma Landet-Lacoste</p>
+                <!-- TODO CINESIE: à compléter — présenter le sujet de la série et votre approche (intention, dispositif de tournage, temps passé sur le terrain…) -->
+                <!-- TODO CINESIE: à compléter — section « Diffusion » : où la vidéo a-t-elle été diffusée (site, réseaux, projection, événement) ? -->
             </div>
         </section>
 
@@ -114,6 +146,51 @@
             <div class="image-item">
                 <img src="images/cire1.jpg" alt="La machine à expulser, CIRÉ ASBL — Cinésie Production" width="1920" height="1080" loading="lazy" decoding="async">
             </div>
+        </section>
+
+        <!-- Projets similaires, service et contact -->
+        <section class="project-more">
+            <h2 class="project-h2">Projets similaires</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <a href="ong-equipop.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/EQUIPOP1.jpg" alt="ONG Equipop — capsules réseaux sociaux" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/EQUIPOP2.jpg" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">ONG Equipop</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Capsules réseaux sociaux</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="project-card">
+                    <a href="fdss.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/fdss2.jpg" alt="Fédération des Services Sociaux — capsules réseaux sociaux" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/fdss3.jpg" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">Fédération des Services Sociaux</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Capsules réseaux sociaux</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="project-card">
+                    <a href="huitquestionscap.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/echos1.jpg" alt="Echos Communication — capsules tutorielles" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/echos2.jpg" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">Echos Communication</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Capsules tutorielles</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <p class="project-service-link">Un projet de capsules vidéo ? <a href="capsules-reseaux-sociaux.html">Découvrez notre approche des capsules pour les réseaux sociaux</a>.</p>
+            <a href="contact.html" class="cta-button">Parlons de votre projet</a>
         </section>
     </main>
 

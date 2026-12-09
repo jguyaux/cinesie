@@ -42,6 +42,32 @@
   }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://cinesie.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Projets",
+      "item": "https://cinesie.com/projets.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Rendre Visible l'Invisible",
+      "item": "https://cinesie.com/rendre-visible-linvisible-1.html"
+    }
+  ]
+}
+</script>
 </head>
 <body>
     <!-- HEADER -->
@@ -53,6 +79,7 @@
 
     <!-- Contenu du projet -->
     <main class="project-page">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane"><ol><li><a href="index.html">Accueil</a></li><li><a href="projets.html">Projets</a></li><li aria-current="page">Rendre Visible l'Invisible</li></ol></nav>
         <!-- Section vidéo et description -->
         <section class="project-details">
             <div class="project-title">
@@ -65,8 +92,12 @@
             
             
             <div class="project-description">
-                <p>Nous étions à nouveau présents cette année à l'événement du front Rendre Visible l'Invisible dans le cadre de <strong> journée mondiale du refus de la misère </strong> afin de filmer l'événement. Cette année, la thématique était l'absurdité administrative qui prive les personnes de leurs droits fondamentaux. Nous sommes fiers de vous présenter la rétrospective !</p>
-                <p>Réalisation: Jonas Guyaux et Emma Landet-Lacoste</p>
+                <h2 class="project-h2">Le projet</h2>
+                <p>Nous étions à nouveau présents cette année à l'événement du front Rendre Visible l'Invisible dans le cadre de la Journée mondiale du refus de la misère afin de filmer l'événement. Cette année, la thématique était l'absurdité administrative qui prive les personnes de leurs droits fondamentaux. Nous sommes fiers de vous présenter la rétrospective !</p>
+                <h2 class="project-h2">Notre approche</h2>
+                <p><strong>Réalisation :</strong> Jonas Guyaux et Emma Landet-Lacoste</p>
+                <!-- TODO CINESIE: à compléter — décrire votre approche (intention, dispositif de tournage, temps passé sur le terrain…) -->
+                <!-- TODO CINESIE: à compléter — section « Diffusion » : où la vidéo a-t-elle été diffusée (site, réseaux, projection, événement) ? -->
             </div>
         </section>        
 
@@ -121,6 +152,51 @@
                 <img src="images/projet2-image16.jpg" alt="Tournage Rendre Visible l'Invisible 2024 — Cinésie Production" width="3840" height="2160" loading="lazy" decoding="async">
             </div>
             
+        </section>
+
+        <!-- Projets similaires, service et contact -->
+        <section class="project-more">
+            <h2 class="project-h2">Projets similaires</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <a href="rvi2025.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/rvi6.jpg" alt="Rendre Visible l'Invisible — aftermovie 2025" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/rvi7.jpg" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">Rendre Visible l'Invisible</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Aftermovie 2025</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="project-card">
+                    <a href="atdquartmonde.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/atd8.jpg" alt="ATD Quart Monde — interview témoignage" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/atd2.jpg" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">ATD Quart Monde</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Interview témoignage</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="project-card">
+                    <a href="fnsf.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/fnsf3.jpg" alt="Solidarité Femmes — capsules et aftermovie" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/fnsf1.jpg" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">Solidarité Femmes</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Capsules et aftermovie</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <p class="project-service-link">Un événement à filmer ? <a href="aftermovie-evenement.html">Découvrez notre approche de l'aftermovie et de la captation d'événement</a>.</p>
+            <a href="contact.html" class="cta-button">Parlons de votre projet</a>
         </section>
     </main>
 

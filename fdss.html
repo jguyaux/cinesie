@@ -42,6 +42,32 @@
   }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://cinesie.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Projets",
+      "item": "https://cinesie.com/projets.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Fédération des Services Sociaux",
+      "item": "https://cinesie.com/fdss.html"
+    }
+  ]
+}
+</script>
 </head>
 <body>
     <!-- HEADER -->
@@ -53,6 +79,7 @@
 
     <!-- Contenu du projet -->
     <main class="project-page">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane"><ol><li><a href="index.html">Accueil</a></li><li><a href="projets.html">Projets</a></li><li aria-current="page">Fédération des Services Sociaux</li></ol></nav>
         <!-- Section vidéo et description -->
         <section class="project-details">
             <div class="project-title">
@@ -106,9 +133,11 @@
                 </div>
             </div>
             <div class="project-description">
-                <p> Cela fait près de deux ans que Jonas travaille à la Fédération des Services Sociaux comme chargé de communication. Il a eu, à cette occasion, l'opportunité de réaliser
-                    des dizaines de vidéos à destination des réseaux sociaux. Voici quelques arrêts sur image de certains projets : mobilisations, actions, présentation de services sociaux...
-                Vous pouvez retrouver les vidéos sur la page instagram de la FdSS</p>
+                <h2 class="project-h2">Le projet</h2>
+                <p>Cela fait près de deux ans que Jonas travaille à la Fédération des Services Sociaux comme chargé de communication. Il a eu, à cette occasion, l'opportunité de réaliser des dizaines de vidéos à destination des réseaux sociaux : mobilisations, actions, présentation de services sociaux…</p>
+                <h2 class="project-h2">Diffusion</h2>
+                <p>Vous pouvez retrouver les vidéos sur la page Instagram de la FdSS. Voici quelques arrêts sur image de certains projets.</p>
+                <!-- TODO CINESIE: à compléter — « Notre approche » : décrire votre approche (intention, dispositif de tournage, temps passé sur le terrain…) -->
             </div>
         </section>        
 
@@ -147,6 +176,51 @@
             <div class="image-item">
                 <img src="images/fdss4.jpg" alt="Image de couverture — Fédération des Services Sociaux" width="1920" height="1080" loading="lazy" decoding="async">
             </div>
+        </section>
+
+        <!-- Projets similaires, service et contact -->
+        <section class="project-more">
+            <h2 class="project-h2">Projets similaires</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <a href="cire-asbl.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/cire2.jpg" alt="CIRÉ ASBL — capsules « la machine à expulser »" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/cire1.jpg" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">CIRÉ ASBL</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Capsules « La machine à expulser »</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="project-card">
+                    <a href="mentor-escale.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/mentorescale5.jpg" alt="Mentor-Escale — vidéo de présentation" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/mentorescale2.jpg" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">Mentor-Escale</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Vidéo de présentation</p>
+                        </div>
+                    </a>
+                </div>
+                <div class="project-card">
+                    <a href="ong-equipop.html" class="project-link">
+                        <div class="project-image">
+                            <img src="images/EQUIPOP1.jpg" alt="ONG Equipop — capsules réseaux sociaux" class="default-image" loading="lazy" decoding="async">
+                            <img src="images/EQUIPOP2.jpg" alt="" class="hover-image" loading="lazy" decoding="async">
+                            <div class="project-title">ONG Equipop</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Capsules réseaux sociaux</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <p class="project-service-link">Un projet de capsules vidéo ? <a href="capsules-reseaux-sociaux.html">Découvrez notre approche des capsules pour les réseaux sociaux</a>.</p>
+            <a href="contact.html" class="cta-button">Parlons de votre projet</a>
         </section>
     </main>
 
