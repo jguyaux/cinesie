@@ -68,28 +68,26 @@
     </header>
 
     <!-- SECTION CONTACT -->
-    <section id="contact" class="contact-section">
-        <h1 class="contact-title">Contact et devis vidéo</h1>
-        <p class="contact-description">Vous avez un projet vidéo pour votre association, votre ONG ou votre collectif, ou simplement une question ?</p>
-        <p class="contact-description">
-            N'hésitez pas à nous contacter directement :
-            <strong>
-                <a href="mailto:cinesieprod@gmail.com">cinesieprod@gmail.com</a> /
-                <a href="tel:+32473592882">+32 473 59 28 82</a>
-            </strong>
-        </p>
+    <section id="contact" class="home-section contact-page">
+        <div class="main-container contact-layout">
+            <div class="contact-intro">
+                <h1>Contact et devis vidéo</h1>
+                <p>Vous avez un projet vidéo pour votre association, votre ONG ou votre collectif, ou simplement une question ? Écrivez-nous, appelez-nous ou remplissez le formulaire.</p>
+                <ul class="contact-infos">
+                    <li><i class="fa-regular fa-envelope" aria-hidden="true"></i><a href="mailto:cinesieprod@gmail.com">cinesieprod@gmail.com</a></li>
+                    <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+32473592882">+32 473 59 28 82</a></li>
+                    <li><i class="fab fa-instagram" aria-hidden="true"></i><a href="https://instagram.com/cinesie.prod" target="_blank" rel="noopener">@cinesie.prod</a></li>
+                    <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Basés à Bruxelles, Belgique</span></li>
+                </ul>
+                <ul class="contact-promises">
+                    <li><i class="fa-solid fa-check" aria-hidden="true"></i>Devis gratuit</li>
+                    <li><i class="fa-solid fa-check" aria-hidden="true"></i>Réponse sous 2 jours ouvrables maximum</li>
+                </ul>
+                <p>Nous tournons en priorité à Bruxelles, en Wallonie et partout en Belgique, et nous sommes aussi actifs en France, notamment à Paris et à Marseille. Pour d'autres destinations, parlons-en.</p>
+                <a href="services.html" class="text-link">Pas encore sûr du format ? Découvrez nos services →</a>
+            </div>
 
-        <ul class="contact-infos">
-            <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Basés à Bruxelles, Belgique</li>
-            <li><i class="fa-regular fa-envelope" aria-hidden="true"></i> <a href="mailto:cinesieprod@gmail.com">cinesieprod@gmail.com</a></li>
-            <li><i class="fa-solid fa-phone" aria-hidden="true"></i> <a href="tel:+32473592882">+32 473 59 28 82</a></li>
-            <li><i class="fab fa-instagram" aria-hidden="true"></i> <a href="https://instagram.com/cinesie.prod" target="_blank" rel="noopener">@cinesie.prod</a></li>
-        </ul>
-        <p class="contact-description"><strong>Le devis est gratuit</strong> et nous vous répondons sous <strong>2 jours ouvrables maximum</strong>.</p>
-        <p class="contact-description contact-zone">Nous tournons en priorité à Bruxelles, en Wallonie et partout en Belgique, et nous sommes aussi actifs en France, notamment à Paris et à Marseille. Pour d'autres destinations, parlons-en.</p>
-
-        <p class="contact-description">Ou via ce formulaire :</p>
-
+            <div class="contact-form-card">
         <!-- Pour activer ce formulaire : créez un compte sur formspree.io,
              créez un form lié à cinesieprod@gmail.com, et remplacez
              VOTRE_ID_FORMSPREE par l'identifiant fourni (ex: xyzabcde) -->
@@ -106,11 +104,12 @@
                 <label for="project-type">Type de projet</label>
                 <select id="project-type" name="project-type" required>
                     <option value="" disabled selected>Choisissez un type</option>
-                    <option value="Documentaire">Documentaire</option>
                     <option value="Aftermovie">Aftermovie / événement</option>
-                    <option value="Capsule réseaux sociaux">Capsule réseaux sociaux</option>
-                    <option value="Clip musical">Clip musical</option>
-                    <option value="Vidéo promotionnelle">Vidéo promotionnelle</option>
+                    <option value="Capsule réseaux sociaux">Capsules réseaux sociaux</option>
+                    <option value="Vidéo de présentation">Vidéo de présentation / promotionnelle</option>
+                    <option value="Interview témoignage">Interview / témoignage</option>
+                    <option value="Clip musical">Clip / live session</option>
+                    <option value="Documentaire">Documentaire</option>
                     <!-- ATELIERS MASQUÉS (à réactiver) : <option value="Atelier">Atelier photo / vidéo</option> -->
                     <option value="Autre">Autre / je ne sais pas encore</option>
                 </select>
@@ -119,7 +118,7 @@
                 <label for="message">Message</label>
                 <textarea id="message" name="message" rows="5" placeholder="Décrivez votre projet ou votre question" required></textarea>
             </div>
-            <button type="submit" class="contact-button" id="submit-btn">Envoyer</button>
+            <button type="submit" class="cta-button contact-submit" id="submit-btn">Envoyer</button>
         </form>
 
         <div id="form-success" style="display:none; max-width:600px; margin:20px auto; padding:20px; background:#f0faf0; border:1px solid #a3d9a5; border-radius:5px; color:#2d6a2d; text-align:center;">
@@ -128,7 +127,8 @@
         <div id="form-error" style="display:none; max-width:600px; margin:20px auto; padding:20px; background:#fdf0f0; border:1px solid #e0a0a0; border-radius:5px; color:#7a2020; text-align:center;">
             Une erreur s'est produite. Écrivez-nous directement à <a href="mailto:cinesieprod@gmail.com">cinesieprod@gmail.com</a>.
         </div>
-        <p class="contact-services">Pas encore sûr du format ? Découvrez nos services : <a href="aftermovie-evenement.html">aftermovies et captations d'événements</a>, <a href="capsules-reseaux-sociaux.html">capsules pour les réseaux sociaux</a>, <a href="video-presentation.html">vidéos de présentation</a>, <a href="interview-temoignage.html">interviews et témoignages</a>, <a href="clip-live-session.html">clips et live sessions</a> et <a href="documentaire.html">documentaires</a>.</p>
+            </div>
+        </div>
     </section>
 
     <script>

@@ -83,12 +83,6 @@ function chargerFooter() {
             <div class="footer-logo">
                 <img src="images/logo.svg" alt="Cinésie Production" class="logo">
             </div>
-            <div class="footer-services" role="navigation" aria-label="Nos services">
-                <p class="footer-services-title"><a href="services.html">Nos services</a></p>
-                <ul>
-                    ${SERVICES.map(s => `<li><a href="${s.lien}">${s.titre}</a></li>`).join('')}
-                </ul>
-            </div>
             <div class="footer-info">
                 <p>Emma Landet-Lacoste, Jonas Guyaux</p>
                 <p>Production audiovisuelle à Bruxelles, Belgique</p>
