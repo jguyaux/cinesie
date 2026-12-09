@@ -3804,3 +3804,8 @@ h2.project-h2.image-grid-title {
     .project-intro,
     .project-intro-vertical { grid-template-columns: 1fr; gap: 25px; }
 }
+
+/* Portfolio : la carte d'introduction occupe deux colonnes (texte plus long) */
+@media (min-width: 1201px) {
+    .portfolio-intro-card { grid-column: span 2; }
+}
