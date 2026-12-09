@@ -3585,3 +3585,13 @@ h1.contact-title { margin-top: 0.83em; }
     .about-page .about-text h1,
     .about-page .about-text h2 { font-size: 1.5em; }
 }
+
+/* À propos : « Nos services » texte à gauche, cartes à droite (3 x 2) */
+.about-services .services-grid-compact {
+    order: 2;
+    grid-template-columns: repeat(3, 1fr);
+}
+.about-services .about-text { order: 1; }
+@media (max-width: 768px) {
+    .about-services .services-grid-compact { grid-template-columns: repeat(2, 1fr); }
+}
