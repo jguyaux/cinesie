@@ -656,3 +656,19 @@ document.addEventListener('DOMContentLoaded', function() {
     // initialize
     updateDisplay();
 });
+// Carrousels de projets écrits directement dans la page (pages services) :
+// mêmes flèches que les carrousels de l'accueil (créés par home-config.js).
+document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('.projet-carousel[data-static-carousel]').forEach(function (carousel) {
+        var track = carousel.querySelector('.carousel-track');
+        var prev = carousel.querySelector('.carousel-prev');
+        var next = carousel.querySelector('.carousel-next');
+        if (!track || !prev || !next) return;
+        var step = function () {
+            var card = track.querySelector('.project-card');
+            return card ? card.offsetWidth + 2.5 : 300;
+        };
+        prev.addEventListener('click', function () { track.scrollBy({ left: -step(), behavior: 'smooth' }); });
+        next.addEventListener('click', function () { track.scrollBy({ left: step(), behavior: 'smooth' }); });
+    });
+});
