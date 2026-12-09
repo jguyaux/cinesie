@@ -150,13 +150,33 @@
         <!-- Projets similaires, service et contact -->
         <section class="project-more">
             <h2 class="project-h2">Projets similaires</h2>
-            <div class="projects-grid">
+            <div class="projet-carousel" data-static-carousel>
+                <div class="carousel-header carousel-header-right">
+                    <div class="carousel-nav-btns">
+                        <button class="carousel-prev" aria-label="Projets précédents">
+                            <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <line x1="30" y1="20" x2="10" y2="20" stroke="#333" stroke-width="1.5"/>
+                                <polyline points="18,12 10,20 18,28" fill="none" stroke="#333" stroke-width="1.5"/>
+                            </svg>
+                        </button>
+                        <button class="carousel-next" aria-label="Projets suivants">
+                            <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <line x1="10" y1="20" x2="30" y2="20" stroke="#333" stroke-width="1.5"/>
+                                <polyline points="22,12 30,20 22,28" fill="none" stroke="#333" stroke-width="1.5"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="carousel-track">
                 <div class="project-card">
                     <a href="rvi2025.html" class="project-link">
                         <div class="project-image">
                             <img src="images/rvi6.jpg" alt="Rendre Visible l'Invisible — aftermovie 2025" class="default-image" loading="lazy" decoding="async">
                             <img src="images/rvi7.jpg" alt="" class="hover-image" loading="lazy" decoding="async">
-                            <div class="project-title project-title-stack">Rendre Visible l'Invisible<span>Aftermovie 2025</span></div>
+                            <div class="project-title">Rendre Visible l'Invisible</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Aftermovie 2025</p>
                         </div>
                     </a>
                 </div>
@@ -165,7 +185,10 @@
                         <div class="project-image">
                             <img src="images/projet2.jpg" alt="Rendre Visible l'Invisible — aftermovie 2024" class="default-image" loading="lazy" decoding="async">
                             <img src="images/projet2-image2.jpg" alt="" class="hover-image" loading="lazy" decoding="async">
-                            <div class="project-title project-title-stack">Rendre Visible l'Invisible<span>Aftermovie 2024</span></div>
+                            <div class="project-title">Rendre Visible l'Invisible</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Aftermovie 2024</p>
                         </div>
                     </a>
                 </div>
@@ -174,10 +197,14 @@
                         <div class="project-image">
                             <img src="images/EQUIPOP1.jpg" alt="ONG Equipop — capsules réseaux sociaux" class="default-image" loading="lazy" decoding="async">
                             <img src="images/EQUIPOP2.jpg" alt="" class="hover-image" loading="lazy" decoding="async">
-                            <div class="project-title project-title-stack">ONG Equipop<span>Capsules réseaux sociaux</span></div>
+                            <div class="project-title">ONG Equipop</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Capsules réseaux sociaux</p>
                         </div>
                     </a>
                 </div>
+            </div>
             </div>
             <p class="project-service-link">Un événement à filmer ? <a href="aftermovie-evenement.html">Découvrez notre approche de l'aftermovie et de la captation d'événement</a>.</p>
             <a href="contact.html" class="cta-button">Parlons de votre projet</a>

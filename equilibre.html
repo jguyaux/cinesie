@@ -154,13 +154,33 @@
         <!-- Projets similaires, service et contact -->
         <section class="project-more">
             <h2 class="project-h2">Projets similaires</h2>
-            <div class="projects-grid">
+            <div class="projet-carousel" data-static-carousel>
+                <div class="carousel-header carousel-header-right">
+                    <div class="carousel-nav-btns">
+                        <button class="carousel-prev" aria-label="Projets précédents">
+                            <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <line x1="30" y1="20" x2="10" y2="20" stroke="#333" stroke-width="1.5"/>
+                                <polyline points="18,12 10,20 18,28" fill="none" stroke="#333" stroke-width="1.5"/>
+                            </svg>
+                        </button>
+                        <button class="carousel-next" aria-label="Projets suivants">
+                            <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <line x1="10" y1="20" x2="30" y2="20" stroke="#333" stroke-width="1.5"/>
+                                <polyline points="22,12 30,20 22,28" fill="none" stroke="#333" stroke-width="1.5"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="carousel-track">
                 <div class="project-card">
                     <a href="la-vie-au-bout-de-chez-soi.html" class="project-link">
                         <div class="project-image">
                             <img src="images/projet7.png" alt="La vie au bout de chez soi — documentaire" class="default-image" loading="lazy" decoding="async">
                             <img src="images/projet7-image2.png" alt="" class="hover-image" loading="lazy" decoding="async">
-                            <div class="project-title project-title-stack">La vie au bout de chez soi<span>Documentaire</span></div>
+                            <div class="project-title">La vie au bout de chez soi</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Documentaire</p>
                         </div>
                     </a>
                 </div>
@@ -169,7 +189,10 @@
                         <div class="project-image">
                             <img src="images/Libre-image4.png" alt="Libre — portrait documentaire" class="default-image" loading="lazy" decoding="async">
                             <img src="images/Libre-image1.png" alt="" class="hover-image" loading="lazy" decoding="async">
-                            <div class="project-title project-title-stack">Libre<span>Portrait documentaire</span></div>
+                            <div class="project-title">Libre</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Portrait documentaire</p>
                         </div>
                     </a>
                 </div>
@@ -178,10 +201,14 @@
                         <div class="project-image">
                             <img src="images/projet6.jpg" alt="En soi, vers l'autre — documentaire sur la compagnie dyptik" class="default-image" loading="lazy" decoding="async">
                             <img src="images/Dyptik 02.png" alt="" class="hover-image" loading="lazy" decoding="async">
-                            <div class="project-title project-title-stack">En soi, vers l'autre<span>Documentaire sur la compagnie Dyptik</span></div>
+                            <div class="project-title">En soi, vers l'autre</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Documentaire sur la compagnie Dyptik</p>
                         </div>
                     </a>
                 </div>
+            </div>
             </div>
             <p class="project-service-link">Un projet de documentaire ? <a href="documentaire.html">Découvrez notre approche de la réalisation documentaire</a>.</p>
             <a href="contact.html" class="cta-button">Parlons de votre projet</a>

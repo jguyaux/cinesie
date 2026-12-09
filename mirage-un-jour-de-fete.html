@@ -113,13 +113,33 @@
         <!-- Projets similaires, service et contact -->
         <section class="project-more">
             <h2 class="project-h2">Projets similaires</h2>
-            <div class="projects-grid">
+            <div class="projet-carousel" data-static-carousel>
+                <div class="carousel-header carousel-header-right">
+                    <div class="carousel-nav-btns">
+                        <button class="carousel-prev" aria-label="Projets précédents">
+                            <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <line x1="30" y1="20" x2="10" y2="20" stroke="#333" stroke-width="1.5"/>
+                                <polyline points="18,12 10,20 18,28" fill="none" stroke="#333" stroke-width="1.5"/>
+                            </svg>
+                        </button>
+                        <button class="carousel-next" aria-label="Projets suivants">
+                            <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <line x1="10" y1="20" x2="30" y2="20" stroke="#333" stroke-width="1.5"/>
+                                <polyline points="22,12 30,20 22,28" fill="none" stroke="#333" stroke-width="1.5"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                <div class="carousel-track">
                 <div class="project-card">
                     <a href="en-soi-vers-lautre.html" class="project-link">
                         <div class="project-image">
                             <img src="images/projet6.jpg" alt="En soi, vers l'autre — documentaire sur la compagnie dyptik" class="default-image" loading="lazy" decoding="async">
                             <img src="images/Dyptik 02.png" alt="" class="hover-image" loading="lazy" decoding="async">
-                            <div class="project-title project-title-stack">En soi, vers l'autre<span>Documentaire sur la compagnie Dyptik</span></div>
+                            <div class="project-title">En soi, vers l'autre</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Documentaire sur la compagnie Dyptik</p>
                         </div>
                     </a>
                 </div>
@@ -128,7 +148,10 @@
                         <div class="project-image">
                             <img src="images/Bubble 01.png" alt="Le ridicule ne tue pas... — documentaire" class="default-image" loading="lazy" decoding="async">
                             <img src="images/Bubble 03.png" alt="" class="hover-image" loading="lazy" decoding="async">
-                            <div class="project-title project-title-stack">Le ridicule ne tue pas...<span>Documentaire</span></div>
+                            <div class="project-title">Le ridicule ne tue pas...</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Documentaire</p>
                         </div>
                     </a>
                 </div>
@@ -137,10 +160,14 @@
                         <div class="project-image">
                             <img src="images/projet8-image1.jpg" alt="Souffle de couleurs — portrait d'artiste" class="default-image" loading="lazy" decoding="async">
                             <img src="images/projet8-image6.jpg" alt="" class="hover-image" loading="lazy" decoding="async">
-                            <div class="project-title project-title-stack">Souffle de couleurs<span>Portrait d'artiste</span></div>
+                            <div class="project-title">Souffle de couleurs</div>
+                        </div>
+                        <div class="project-info">
+                            <p>Portrait d'artiste</p>
                         </div>
                     </a>
                 </div>
+            </div>
             </div>
             <p class="project-service-link">Un événement à filmer ? <a href="aftermovie-evenement.html">Découvrez notre approche de l'aftermovie et de la captation d'événement</a>.</p>
             <a href="contact.html" class="cta-button">Parlons de votre projet</a>
