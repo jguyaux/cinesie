@@ -3630,7 +3630,3 @@ p, li, summary {
 /* Pages projets : « Projets similaires » en carrousel, comme sur les pages services */
 .project-more { width: 100%; box-sizing: border-box; }
 .project-more .projet-carousel { margin: 10px 0 30px; }
-@media (min-width: 1001px) {
-    /* 3 projets tiennent à l'écran : flèches inutiles */
-    .project-more .carousel-header { display: none; }
-}

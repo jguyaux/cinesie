@@ -280,7 +280,8 @@ function injectProjectNav() {
     } catch (e) { /* safe-fail */ }
 }
 
-document.addEventListener('DOMContentLoaded', injectProjectNav);
+// Flèches projet précédent/suivant désactivées : remplacées par « Projets similaires »
+// document.addEventListener('DOMContentLoaded', injectProjectNav);
 
 // Enable swipe navigation between projects on touch devices
 function enableProjectSwipe() {
@@ -334,10 +335,8 @@ function injectProjectSwipeHint() {
     setTimeout(() => { hint.style.opacity = '0'; hint.style.transition = 'opacity 0.6s ease'; }, 3500);
 }
 
-document.addEventListener('DOMContentLoaded', function() {
-    enableProjectSwipe();
-    injectProjectSwipeHint();
-});
+// Balayage entre projets désactivé (conflit avec le carrousel « Projets similaires »)
+// document.addEventListener('DOMContentLoaded', function() { enableProjectSwipe(); injectProjectSwipeHint(); });
 
 // Mark 'Projets' menu item active on project pages (wait if menu is loaded asynchronously)
 function markProjetsMenuActive(retries = 10) {
