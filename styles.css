@@ -3666,3 +3666,19 @@ h2.project-h2.image-grid-title {
 @media (max-width: 768px) {
     h2.project-h2.image-grid-title { font-size: 1.5em; }
 }
+
+/* Pages projets : tous les titres de section (Le projet, Notre approche, Diffusion,
+   Quelques arrêts sur image, Projets similaires) dans le même style */
+.project-page h2.project-h2 {
+    font-size: 1.8em;
+    font-weight: bold;
+    text-transform: none;
+    letter-spacing: normal;
+    color: #333;
+    line-height: 1.25;
+}
+.project-description h2.project-h2 { margin: 35px 0 12px; }
+.project-description h2.project-h2:first-child { margin-top: 10px; }
+@media (max-width: 768px) {
+    .project-page h2.project-h2 { font-size: 1.5em; }
+}
