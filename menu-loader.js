@@ -5,6 +5,7 @@ const SERVICES = [
     { lien: 'aftermovie-evenement.html', titre: 'Aftermovie et événements' },
     { lien: 'capsules-reseaux-sociaux.html', titre: 'Capsules réseaux sociaux' },
     { lien: 'video-presentation.html', titre: 'Vidéo de présentation' },
+    { lien: 'interview-temoignage.html', titre: 'Interview et témoignage' },
     { lien: 'clip-live-session.html', titre: 'Clip et live session' },
     { lien: 'documentaire.html', titre: 'Réalisation documentaire' },
 ];
