@@ -3204,7 +3204,7 @@ h1.contact-title { margin-top: 0.83em; }
 @media (max-width: 768px) {
     .project-more .projects-grid { grid-template-columns: 1fr; }
 }
-.project-page .breadcrumb { max-width: 1400px; }
+.project-page .breadcrumb, body > .breadcrumb { max-width: 1400px; padding: 20px 20px 0; }
 
 /* Accueil : « Notre mission » passe de H3 à H2 (même apparence) */
 .about-text h2 { font-size: 1.8em; margin-bottom: 20px; color: #333; }
