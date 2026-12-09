@@ -3630,3 +3630,25 @@ p, li, summary {
 /* Pages projets : « Projets similaires » en carrousel, comme sur les pages services */
 .project-more { width: 100%; box-sizing: border-box; }
 .project-more .projet-carousel { margin: 10px 0 30px; }
+
+/* Pages projets : arrêts sur image en carrousel (grilles de 4) */
+.image-grid.image-grid-carousel { display: block; width: 100%; }
+.image-carousel-header { gap: 12px; margin-bottom: 10px; }
+.image-carousel-count { font-size: 0.95em; color: #777; letter-spacing: 1px; }
+.image-carousel-track {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+}
+.image-carousel-track::-webkit-scrollbar { display: none; }
+.image-carousel-page {
+    flex: 0 0 100%;
+    scroll-snap-align: start;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5px;
+    align-content: start;
+}
+.image-carousel-page .image-item img { display: block; }

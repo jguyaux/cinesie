@@ -671,3 +671,49 @@ document.addEventListener('DOMContentLoaded', function () {
         next.addEventListener('click', function () { track.scrollBy({ left: step(), behavior: 'smooth' }); });
     });
 });
+
+// Pages projets : arrêts sur image en carrousel, par grilles de 4 (2 × 2)
+document.addEventListener('DOMContentLoaded', function () {
+    var PER_PAGE = 4;
+    document.querySelectorAll('.project-page .image-grid').forEach(function (grid) {
+        var items = Array.prototype.filter.call(grid.children, function (el) { return el.classList.contains('image-item'); });
+        if (items.length <= PER_PAGE) return;
+
+        var track = document.createElement('div');
+        track.className = 'image-carousel-track';
+        for (var i = 0; i < items.length; i += PER_PAGE) {
+            var page = document.createElement('div');
+            page.className = 'image-carousel-page';
+            items.slice(i, i + PER_PAGE).forEach(function (item) { page.appendChild(item); });
+            track.appendChild(page);
+        }
+        var pages = track.children.length;
+
+        var arrow = function (dir) {
+            var d = dir === 'prev'
+                ? '<line x1="30" y1="20" x2="10" y2="20" stroke="#333" stroke-width="1.5"/><polyline points="18,12 10,20 18,28" fill="none" stroke="#333" stroke-width="1.5"/>'
+                : '<line x1="10" y1="20" x2="30" y2="20" stroke="#333" stroke-width="1.5"/><polyline points="22,12 30,20 22,28" fill="none" stroke="#333" stroke-width="1.5"/>';
+            return '<button class="carousel-' + dir + '" aria-label="' + (dir === 'prev' ? 'Images précédentes' : 'Images suivantes') + '">' +
+                '<svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">' + d + '</svg></button>';
+        };
+        var header = document.createElement('div');
+        header.className = 'carousel-header carousel-header-right image-carousel-header';
+        header.innerHTML = '<span class="image-carousel-count">1 / ' + pages + '</span>' +
+            '<div class="carousel-nav-btns">' + arrow('prev') + arrow('next') + '</div>';
+
+        grid.innerHTML = '';
+        grid.classList.add('image-grid-carousel');
+        grid.appendChild(header);
+        grid.appendChild(track);
+
+        var count = header.querySelector('.image-carousel-count');
+        var current = function () { return Math.round(track.scrollLeft / track.clientWidth); };
+        var go = function (n) {
+            n = (n + pages) % pages;
+            track.scrollTo({ left: n * track.clientWidth, behavior: 'smooth' });
+        };
+        header.querySelector('.carousel-prev').addEventListener('click', function () { go(current() - 1); });
+        header.querySelector('.carousel-next').addEventListener('click', function () { go(current() + 1); });
+        track.addEventListener('scroll', function () { count.textContent = (current() + 1) + ' / ' + pages; });
+    });
+});
