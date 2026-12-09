@@ -3785,3 +3785,22 @@ h2.project-h2.image-grid-title {
 @media (max-width: 768px) {
     .video-insta-row { grid-template-columns: minmax(0, 400px); }
 }
+
+/* ===== Pages projets : vidéo à gauche, « Le projet » à droite ===== */
+.project-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    gap: 50px;
+    align-items: center;
+    width: 100%;
+    margin-top: 10px;
+}
+.project-intro-vertical { grid-template-columns: minmax(0, 400px) minmax(0, 1fr); justify-content: center; }
+.project-intro .project-media { width: 100%; min-width: 0; }
+.project-intro .project-media > div[style] { margin: 0 !important; }
+.project-intro .project-description { max-width: none; margin: 0; }
+.project-intro .project-description h2.project-h2:first-child { margin-top: 0; }
+@media (max-width: 900px) {
+    .project-intro,
+    .project-intro-vertical { grid-template-columns: 1fr; gap: 25px; }
+}
