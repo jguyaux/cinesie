@@ -3607,3 +3607,19 @@ h1.contact-title { margin-top: 0.83em; }
     max-width: 340px;
     margin: 0 auto;
 }
+
+/* ===== Typographie : pas de mot seul sur la dernière ligne ===== */
+/* Titres et textes courts centrés : lignes équilibrées */
+h1, h2, h3, h4,
+.section-header p,
+.contact-text p,
+.hero-subtitle,
+.about-video-caption,
+.portfolio-cta p,
+.project-service-link {
+    text-wrap: balance;
+}
+/* Paragraphes : évite les mots orphelins en fin de paragraphe */
+p, li, summary {
+    text-wrap: pretty;
+}
