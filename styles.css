@@ -599,7 +599,7 @@ nav a:hover {
 @media (max-width: 768px) {
     .video-background {
         position: relative; /* let it size naturally */
-        background-image: url('images/loco19.jpg');
+        background-image: url('images/loco19.webp');
         background-size: cover;
         background-position: center;
         height: 45vh;
@@ -1623,7 +1623,7 @@ footer {
 /* Section héro avec image intégrée */
 .atelier-hero {
     position: relative;
-    background: url('images/atelierphoto.jpg') center/cover no-repeat;
+    background: url('images/atelierphoto.webp') center/cover no-repeat;
     min-height: 60vh;
     display: flex;
     align-items: center;
