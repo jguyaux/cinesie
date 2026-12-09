@@ -3623,3 +3623,6 @@ h1, h2, h3, h4,
 p, li, summary {
     text-wrap: pretty;
 }
+
+/* Titres de section : zone plus large (titre centré, sous-titre sur une ligne sur ordinateur) */
+.section-header { max-width: 1100px; }
