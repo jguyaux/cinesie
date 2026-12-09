@@ -3682,3 +3682,65 @@ h2.project-h2.image-grid-title {
 @media (max-width: 768px) {
     .project-page h2.project-h2 { font-size: 1.5em; }
 }
+
+/* ===== Pages projets : mise en page soignée (modèle des pages services) ===== */
+.project-page { padding: 0 20px; box-sizing: border-box; }
+.project-details { gap: 30px; }
+.project-details > .project-title {
+    max-width: 900px;
+    margin: 30px auto 0;
+    text-align: center;
+}
+.project-details > .project-title h1 {
+    font-size: 2.2em;
+    font-weight: bold;
+    line-height: 1.2;
+    color: #333;
+    margin: 0 0 12px;
+}
+.project-details > .project-title .project-subtitle {
+    font-size: 0.95em;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #888;
+    line-height: 1.5;
+    margin: 0;
+}
+/* Texte du projet : colonne de lecture confortable */
+.project-page .project-description {
+    max-width: 820px;
+    margin: 10px auto 0;
+    padding: 0;
+    text-align: left;
+}
+.project-page .project-description p {
+    font-size: 1.1em;
+    line-height: 1.75;
+    color: #444;
+    margin: 0 0 14px;
+}
+.project-page .project-description strong { color: #333; }
+/* Arrêts sur image : bande grise pleine largeur */
+.project-stills {
+    width: 100%;
+    margin-top: 60px;
+    padding: 50px 0 60px;
+    background: #f8f8f8;
+    box-shadow: 0 0 0 100vmax #f8f8f8;
+    clip-path: inset(0 -100vmax);
+}
+.project-stills h2.project-h2.image-grid-title { margin: 0 auto 20px; }
+/* Projets similaires */
+.project-page .project-more { margin: 60px auto 0; padding: 0 0 60px; }
+.project-page .project-more h2.project-h2 { margin: 0 0 20px; }
+.project-page .project-service-link { margin: 10px 0 0; }
+@media (max-width: 768px) {
+    .project-page { padding: 0 12px; }
+    .project-details > .project-title { margin-top: 15px; }
+    .project-details > .project-title h1 { font-size: 1.6em; }
+    .project-details > .project-title .project-subtitle { font-size: 0.85em; letter-spacing: 1px; }
+    .project-page .project-description p { font-size: 1em; }
+    .project-stills { margin-top: 40px; padding: 35px 0 40px; }
+    .project-page .project-more { margin-top: 40px; padding-bottom: 40px; }
+}
