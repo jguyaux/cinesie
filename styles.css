@@ -3831,3 +3831,6 @@ h2.project-h2.image-grid-title {
 }
 .header-social .social-icon.social-icon-line:hover { opacity: 1; transform: none; background: none; }
 .header-social .social-icon.social-icon-line svg { width: 26px; height: 26px; fill: none; display: block; }
+/* Alignement optique avec les majuscules du menu */
+.header-social .social-icon.social-icon-line { transform: translateY(-4px); opacity: 0.85; }
+.header-social .social-icon.social-icon-line:hover { transform: translateY(-4px); }
