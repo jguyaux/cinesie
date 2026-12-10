@@ -3809,3 +3809,20 @@ h2.project-h2.image-grid-title {
 @media (min-width: 1201px) {
     .portfolio-intro-card { grid-column: span 2; }
 }
+
+/* ===== En-tête : icône Instagram alignée avec le menu ===== */
+header nav { margin-left: auto; display: flex; align-items: center; }
+.menu { align-items: center; }
+.menu li:last-child a { margin-right: 0; }
+.header-social { margin-left: 30px; flex-shrink: 0; }
+.header-social .social-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 1.1rem;
+    line-height: 1;
+    box-sizing: border-box;
+}
+.header-social .social-icon i { line-height: 1; display: block; }
+@media (max-width: 1000px) {
+    .header-social { margin-left: 20px; }
+}
