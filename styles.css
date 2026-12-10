@@ -3809,3 +3809,11 @@ h2.project-h2.image-grid-title {
 @media (min-width: 1201px) {
     .portfolio-intro-card { grid-column: span 2; }
 }
+
+/* ===== En-tête : icône Instagram (menu inchangé) — moins collée au bord, bien centrée ===== */
+.header-social { margin-right: 20px; flex-shrink: 0; }
+.header-social .social-icon { box-sizing: border-box; line-height: 1; }
+.header-social .social-icon i { line-height: 1; display: block; }
+@media (max-width: 1000px) {
+    .header-social { margin-right: 0; }
+}
