@@ -35,8 +35,12 @@ function chargerMenu() {
             </ul>
         </nav>
         <div class="header-social">
-            <a href="https://instagram.com/cinesie.prod" target="_blank" class="social-icon">
-                <i class="fab fa-instagram"></i>
+            <a href="https://instagram.com/cinesie.prod" target="_blank" rel="noopener" class="social-icon social-icon-line" aria-label="Cinésie sur Instagram">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="1.5" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <circle cx="17.3" cy="6.7" r="0.6" fill="#333" stroke="none"/>
+                </svg>
             </a>
         </div>
     `;
