@@ -1,1 +1,6 @@
 .DS_Store
+
+# Documents internes (ne pas publier)
+brief-*.md
+questions-projets.md
+RAPPORT-SEO.md
