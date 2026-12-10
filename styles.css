@@ -3890,3 +3890,14 @@ nav .menu a { white-space: nowrap; }
     height: 100%;
     border: 0;
 }
+
+/* Contact : intertitres discrets (Nos coordonnées, Demande de devis) */
+.contact-page h2.contact-h2 {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #333;
+    margin: 0 0 14px;
+}
+.contact-form-card h2.contact-h2 { margin-bottom: 20px; }
+/* Liens dans les textes des pages projets / showreel : couleur du site au lieu du bleu par défaut */
+.project-page .project-description p a:not(.cta-button) { color: #333; text-decoration: underline; text-underline-offset: 3px; }
