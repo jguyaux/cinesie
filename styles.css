@@ -3840,3 +3840,53 @@ h2.project-h2.image-grid-title {
 .service-top .about-text p a:hover { color: #000; }
 /* Menu : un intitulé ne passe jamais sur deux lignes (« À propos » vers 1440 px) */
 nav .menu a { white-space: nowrap; }
+
+/* ===== Façade vidéo YouTube (yt-facade.js) ===== */
+.yt-facade {
+    position: absolute;
+    inset: 0;
+    background: #000;
+    cursor: pointer;
+    overflow: hidden;
+}
+.yt-facade img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.yt-facade-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 68px;
+    height: 68px;
+    margin: -34px 0 0 -34px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.6);
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+.yt-facade-play::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin: -12px 0 0 -7px;
+    border-style: solid;
+    border-width: 12px 0 12px 20px;
+    border-color: transparent transparent transparent #fff;
+}
+.yt-facade:hover .yt-facade-play,
+.yt-facade-play:focus-visible { background: rgba(0, 0, 0, 0.85); }
+.yt-facade-play:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.video-container .yt-facade-iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
