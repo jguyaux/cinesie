@@ -3834,3 +3834,9 @@ h2.project-h2.image-grid-title {
 /* Alignement optique avec les majuscules du menu */
 .header-social .social-icon.social-icon-line { transform: translateY(-4px); opacity: 0.85; }
 .header-social .social-icon.social-icon-line:hover { transform: translateY(-4px); }
+
+/* Liens dans les textes d'introduction (pages services) */
+.service-top .about-text p a { color: #333; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.service-top .about-text p a:hover { color: #000; }
+/* Menu : un intitulé ne passe jamais sur deux lignes (« À propos » vers 1440 px) */
+nav .menu a { white-space: nowrap; }
