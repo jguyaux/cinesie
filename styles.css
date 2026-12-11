@@ -3906,3 +3906,4 @@ nav .menu a { white-space: nowrap; }
 .clients-list { list-style: none; margin: 0 auto; padding: 0; max-width: 1000px; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 14px; }
 .clients-list li a { display: inline-block; padding: 10px 18px; border: 1px solid #ddd; border-radius: 30px; color: #333; text-decoration: none; font-size: 0.98em; transition: border-color .2s, background-color .2s; }
 .clients-list li a:hover { border-color: #333; background-color: #f5f5f5; }
+.avis-section .clients-list { margin-top: 50px; }
