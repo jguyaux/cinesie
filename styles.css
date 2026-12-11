@@ -3901,3 +3901,8 @@ nav .menu a { white-space: nowrap; }
 .contact-form-card h2.contact-h2 { margin-bottom: 20px; }
 /* Liens dans les textes des pages projets / showreel : couleur du site au lieu du bleu par défaut */
 .project-page .project-description p a:not(.cta-button) { color: #333; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Services : liste « Ils nous ont fait confiance » */
+.clients-list { list-style: none; margin: 0 auto; padding: 0; max-width: 1000px; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 14px; }
+.clients-list li a { display: inline-block; padding: 10px 18px; border: 1px solid #ddd; border-radius: 30px; color: #333; text-decoration: none; font-size: 0.98em; transition: border-color .2s, background-color .2s; }
+.clients-list li a:hover { border-color: #333; background-color: #f5f5f5; }
